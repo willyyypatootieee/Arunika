@@ -1,0 +1,73 @@
+PREFAB Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Props/Logs/Prefabs/UNS_Log.prefab
+MESH UNS_Log_LOD0: Center: (0.04, 0.22, 0.00), Extents: (1.25, 0.24, 0.24) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Color_Palette
+MESH UNS_Log_LOD1: Center: (0.04, 0.22, -0.01), Extents: (1.25, 0.24, 0.24) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Color_Palette
+MESH UNS_Log_LOD2: Center: (0.04, 0.21, -0.01), Extents: (1.25, 0.24, 0.23) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Color_Palette
+MESH UNS_Log_LOD3: Center: (0.04, 0.21, 0.00), Extents: (1.25, 0.24, 0.23) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Color_Palette
+PREFAB Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Bushes/Prefabs/UNS_Bush.prefab
+MESH UNS_Bush_LOD0: Center: (-0.02, 0.57, 0.01), Extents: (1.05, 0.76, 1.06) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Bush_Leaves
+MESH UNS_Bush_LOD1: Center: (0.02, 0.57, 0.01), Extents: (1.11, 0.86, 1.16) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Bush_Leaves
+MESH UNS_Bush_LOD2: Center: (0.07, 0.56, 0.00), Extents: (1.16, 0.95, 1.24) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Bush_Leaves
+MESH UNS_Bush_LOD3: Center: (0.14, 0.56, -0.06), Extents: (1.15, 1.04, 1.27) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ materials=UNS_Bush_Leaves
+CAVE position=(0.00, 0.00, 0.00) rotation=(0.00, 0.00, 0.00) bounds=Center: (-310.00, 28.29, -81.00), Extents: (11.80, 4.47, 24.00)
+CAVE V 0: (-306.70, 23.82, -105.00)
+CAVE V 96: (-305.15, 24.00, -103.00)
+CAVE V 192: (-303.70, 24.18, -101.00)
+CAVE V 288: (-302.46, 24.36, -99.00)
+CAVE V 384: (-301.50, 24.52, -97.00)
+CAVE V 480: (-300.90, 24.67, -95.00)
+CAVE V 576: (-300.70, 24.81, -93.00)
+CAVE V 672: (-300.90, 24.93, -91.00)
+CAVE V 768: (-301.50, 25.03, -89.00)
+CAVE V 864: (-302.46, 25.12, -87.00)
+CAVE V 960: (-303.70, 25.17, -85.00)
+CAVE V 1056: (-305.15, 25.21, -83.00)
+CAVE V 1152: (-306.70, 25.22, -81.00)
+CAVE V 1248: (-308.25, 25.21, -79.00)
+CAVE V 1344: (-309.70, 25.17, -77.00)
+CAVE V 1440: (-310.94, 25.12, -75.00)
+CAVE V 1536: (-311.90, 25.03, -73.00)
+CAVE V 1632: (-312.50, 24.93, -71.00)
+CAVE V 1728: (-312.70, 24.81, -69.00)
+CAVE V 1824: (-312.50, 24.67, -67.00)
+CAVE V 1920: (-311.90, 24.52, -65.00)
+CAVE V 2016: (-310.94, 24.36, -63.00)
+CAVE V 2112: (-309.70, 24.18, -61.00)
+CAVE V 2208: (-308.25, 24.00, -59.00)
+CAVE V 2304: (-306.70, 23.82, -105.00)
+TERRAIN Ground 04 04: Relief Ground 04 04 Assets/HikingWorld/Generated/Relief Ground 04 04.asset
+TERRAIN Ground 05 04: Relief Ground 05 04 Assets/HikingWorld/Generated/Relief Ground 05 04.asset
+ROUTE 01 Basecamp to Pos1: 2016 Center: (-88.27, 24.09, -29.69), Extents: (37.71, 14.01, 70.36)
+ROUTE 02 Long forest approach: 5616 Center: (-172.17, 24.09, -62.00), Extents: (119.69, 14.01, 102.61)
+ROUTE 03 Lake approach: 2304 Center: (42.05, 10.15, -118.56), Extents: (95.47, 6.05, 19.52)

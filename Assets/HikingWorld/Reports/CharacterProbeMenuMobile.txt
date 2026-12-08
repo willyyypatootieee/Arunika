@@ -1,0 +1,17 @@
+2026-10-04T13:09:01 Editor simulation
+PASS Customize outfit wins UI raycast
+PASS Customize hair wins UI raycast
+PASS Customize face wins UI raycast
+PASS Rotate character wins UI raycast
+PASS Customization buttons change all three appearance choices
+PASS Exactly one variant per category visible
+PASS Previous arrow reverses outfit selection
+PASS Selection slide animates and settles
+PASS Interactive preview rotation animates
+PASS Appearance persists to a fresh character instance
+PASS Standalone menu canvas uses requested device mode
+PASS Character uses valid humanoid avatar and playing animation
+PASS Character menu fits safe area
+PASS Mobile landscape viewport is 1280x720
+PASS Mobile customization tap target at least 44 screen pixels
+PASS Input System touchscreen press/release changes outfit through UI module

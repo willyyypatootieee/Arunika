@@ -1,0 +1,21 @@
+Avatar Base_MeshAvatar (UnityEngine.Avatar) valid=True
+Clip Idle_Relaxed human=True
+ RootT.x
+ RootT.y
+ RootT.z
+ RootQ.x
+ RootQ.y
+ RootQ.z
+ RootQ.w
+ LeftFootT.x
+Clip Walk_Forward human=True
+ RootT.x
+ RootT.y
+ RootT.z
+ RootQ.x
+ RootQ.y
+ RootQ.z
+ RootQ.w
+ LeftFootT.x
+Skeleton active=True
+Root active=True

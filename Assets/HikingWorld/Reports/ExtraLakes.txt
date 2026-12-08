@@ -1,0 +1,2 @@
+Telaga Rimba center=(-283.87, 22.70, -176.53) size=36 x 46 m; cleared vegetation=0; arrival=(-260.87, 23.27, -176.53)
+Telaga Pakis center=(-487.24, 106.88, 258.50) size=36 x 46 m; cleared vegetation=166; arrival=(-464.24, 108.16, 258.50)

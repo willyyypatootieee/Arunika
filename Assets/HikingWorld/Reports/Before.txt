@@ -1,0 +1,9 @@
+Arunika pre-build asset audit
+6000.6.0f1
+Assets/Low Poly Survival Pack/Materials/Mat.mat | Standard | supported True | color RGBA(1.000, 1.000, 1.000, 1.000) | texture Assets/Low Poly Survival Pack/Textures/palette.png
+Assets/MountainForestVR/Materials/UNS_Bush_Leaves wind.mat | MountainForest/Vegetation Wind | supported True | color RGBA(0.450, 0.580, 0.220, 1.000) | texture 
+Assets/MountainForestVR/Materials/UNS_Grass wind.mat | MountainForest/Vegetation Wind | supported True | color RGBA(0.520, 0.620, 0.200, 1.000) | texture 
+Assets/MountainForestVR/Materials/UNS_Spruce_Tree_Branch wind.mat | MountainForest/Vegetation Wind | supported True | color RGBA(0.320, 0.430, 0.220, 1.000) | texture 
+Source root Directional Light: 1 transforms / 0 LOD groups
+Source root Mountain Natural Environment: 101946 transforms / 38289 LOD groups
+Source root Overview Camera • editor preview only: 1 transforms / 0 LOD groups

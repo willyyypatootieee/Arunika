@@ -1,0 +1,1 @@
+{"status":"success","result":{"success":true,"frameTime":0.04534457,"renderTime":0.04280086,"triangles":103115,"vertices":291281,"batches":-1,"setPassCalls":20,"drawCalls":95,"dynamicBatchedDrawCalls":3,"staticBatchedDrawCalls":0,"instancedBatchedDrawCalls":28,"shadowCasters":8}}

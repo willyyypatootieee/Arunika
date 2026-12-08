@@ -1,0 +1,11 @@
+PASS Shared jump apex 0.66 m (XR Simulator)
+PASS XR assisted crouch lowers capsule
+PASS XR assisted crouch restores standing height
+PASS XR brisk command increases locomotion speed
+PASS Backpack opens interactive inventory
+PASS Inventory stores actual equipment
+PASS Inventory rejects storing itself
+PASS Inventory retrieves the same equipment
+PASS Inventory closes and releases movement
+PASS Ordered cave expedition records all three checkpoints
+PASS One active AudioListener

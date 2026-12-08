@@ -1,0 +1,5 @@
+2026-10-04T02:37:07
+PASS Selected appearance carried into gameplay scene
+PASS Fresh hike starts with active gameplay
+PASS Returning to standalone menu unloads expedition and clears pause
+PASS Character retained on return to menu

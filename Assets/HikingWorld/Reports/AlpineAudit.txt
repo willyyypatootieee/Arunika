@@ -1,0 +1,4 @@
+Invalid batches: 0; sampled roots: 19310; roots >1.2 m from surface: 2; maximum 2.01 m
+Arunika/Vegetation: supported=True; errors=0
+Arunika/Alpine Ground: supported=True; errors=0
+Debug HUD wired=True

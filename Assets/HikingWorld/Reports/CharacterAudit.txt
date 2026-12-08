@@ -1,0 +1,6 @@
+2026-10-04T02:22:20
+PASS Untitled colliders 76/76
+PASS 12 NPCs
+PASS Player 3x3x3 customization
+PASS Standalone main menu first in build
+PASS Gameplay starts without embedded title

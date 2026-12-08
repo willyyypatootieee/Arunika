@@ -1,0 +1,9 @@
+2026-10-04T13:06:41 XR Editor simulation
+PASS Conversation pauses traversal and world
+PASS Portrait clone has no movement or physics
+PASS NPC portrait renders into dedicated texture
+PASS Indonesian line finishes typewriter while paused
+PASS Dialogue card fits viewport
+PASS Route choice produces branch response: Ikuti penunjuk jalur menuju pos berikutnya. Kita akan bertemu lagi di atas. Jangan terburu-buru, ya.
+PASS Farewell resumes gameplay
+PASS Closing releases portrait objects

@@ -1,0 +1,57 @@
+SOURCE Assets/FBX/Senter.glb exists=True
+  Senter bounds=Center: (0.00, 1.00, -2.71), Extents: (1.67, 1.67, 3.02) materials=Material.001/Shader Graphs/glTF-pbrMetallicRoughness,Material.002/Shader Graphs/glTF-pbrMetallicRoughness,Material.004/Shader Graphs/glTF-pbrMetallicRoughness,Material.003/Shader Graphs/glTF-pbrMetallicRoughness
+SOURCE Assets/ithappy/Animals_FREE/Prefabs/Kitty_001.prefab exists=True
+  Kitty_001 bounds=Center: (0.01, 0.16, -0.05), Extents: (0.09, 0.18, 0.29) materials=Material/Universal Render Pipeline/Lit
+  Animator Kitty (UnityEngine.AnimatorController)
+SOURCE Assets/ithappy/Animals_FREE/Prefabs/Dog_001.prefab exists=True
+  Dog_001 bounds=Center: (0.01, 0.38, 0.09), Extents: (0.21, 0.38, 0.64) materials=Material/Universal Render Pipeline/Lit
+  Animator Dog (UnityEngine.AnimatorController)
+SOURCE Assets/ithappy/Animals_FREE/Prefabs/Horse_001.prefab exists=True
+  Horse_001 bounds=Center: (0.00, 0.78, 0.10), Extents: (0.30, 0.84, 1.25) materials=Material/Universal Render Pipeline/Lit
+  Animator Horse (UnityEngine.AnimatorController)
+SOURCE Assets/Holotna/Mountain/Prefabs/Tree01A.prefab exists=True
+  Tree01_LOD0 bounds=Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47) materials=Leaf01A/Shader Graphs/VegetationMultiColor,Trunk01A/Shader Graphs/VegetationSingleColor
+  Tree01_LOD1 bounds=Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47) materials=Leaf01A/Shader Graphs/VegetationMultiColor,Trunk01A/Shader Graphs/VegetationSingleColor
+  Tree01_LOD2 bounds=Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47) materials=Leaf01A/Shader Graphs/VegetationMultiColor,Trunk01A/Shader Graphs/VegetationSingleColor
+SOURCE Assets/Holotna/Mountain/Prefabs/Tree01B.prefab exists=True
+  Tree01_LOD0 bounds=Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47) materials=Leaf01B/Shader Graphs/VegetationMultiColor,Trunk01B/Shader Graphs/VegetationSingleColor
+  Tree01_LOD1 bounds=Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47) materials=Leaf01B/Shader Graphs/VegetationMultiColor,Trunk01B/Shader Graphs/VegetationSingleColor
+  Tree01_LOD2 bounds=Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47) materials=Leaf01B/Shader Graphs/VegetationMultiColor,Trunk01B/Shader Graphs/VegetationSingleColor
+ANIMALS Wildlife 58
+ANIMALS Deer_001 40
+ANIMALS Chicken_001 18
+GEAR Trail journal Trail journal at (-42.60, 10.96, -96.30)
+GEAR Basecamp spare torch Flashlight at (-49.50, 10.92, -98.00)
+GEAR Backpack Backpack at (-42.08, 11.21, -96.15)
+GEAR Water bottle Water bottle at (-43.00, 10.86, -96.00)
+GEAR Lantern Lantern at (-44.00, 10.86, -96.00)
+GEAR Flashlight Flashlight at (-42.50, 10.98, -95.75)
+GEAR Compass Compass at (-43.50, 10.96, -95.70)
+TABLE Table leg pos=(-41.80, 10.38, -96.00) bounds=Center: (-41.80, 10.38, -96.00), Extents: (0.08, 0.40, 0.40)
+TABLE Equipment table pos=(-43.00, 10.78, -96.00) bounds=Center: (-43.00, 10.78, -96.00), Extents: (1.50, 0.08, 0.55)
+TABLE Table leg pos=(-44.20, 10.38, -96.00) bounds=Center: (-44.20, 10.38, -96.00), Extents: (0.08, 0.40, 0.40)
+LANDMARK Basecamp (-53.00, 10.22, -100.00)
+LANDMARK Pos1 (-125.00, 38.22, 40.00)
+LANDMARK Pos2 (-245.00, 112.22, 245.00)
+LANDMARK FireRegion (-365.00, 172.22, 455.00)
+LANDMARK Pos3 (-170.00, 242.22, 670.00)
+LANDMARK Grassland (45.00, 340.22, 840.00)
+LANDMARK Ridge (65.00, 438.22, 1040.00)
+LANDMARK Summit (145.00, 530.22, 1240.00)
+LANDMARK Lake (137.00, 16.31, -100.00)
+LANDMARK Waterfall (50.00, 27.43, -40.00)
+LANDMARK Lakeside Camp (192.00, 18.15, -86.00)
+LANDMARK Hidden Clearing (-295.00, 23.22, -135.00)
+LANDMARK West Lookout (-520.00, 70.22, 55.00)
+LANDMARK River Crossing (35.00, 47.89, 2.00)
+LANDMARK Tarn (140.00, 99.11, 120.00)
+LANDMARK Forest Shelter (-450.00, 108.15, 280.00)
+LANDMARK Dry Camp (-490.00, 173.15, 510.00)
+LANDMARK East Camp (305.00, 183.22, 560.00)
+LANDMARK Savanna Camp (325.00, 319.22, 855.00)
+LANDMARK Sunrise Spur (450.00, 354.11, 1040.00)
+LANDMARK Gua Embun (-310.00, 24.07, -105.00)
+LANDMARK Telaga Rimba (-260.87, 23.27, -176.53)
+LANDMARK Telaga Pakis (-464.24, 108.16, 258.50)
+LANDMARK Canopy Bridge (305.00, 183.40, 560.00)
+LANDMARK Telaga Arunika (305.00, 183.40, 560.00)

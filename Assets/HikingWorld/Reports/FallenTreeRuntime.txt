@@ -1,0 +1,12 @@
+PASS Crouch fallen trunk 1 shared crouch crossing; exit distance=1.31
+PASS Crouch fallen trunk 11 shared crouch crossing; exit distance=1.31
+PASS Crouch fallen trunk 3 shared crouch crossing; exit distance=1.31
+PASS Crouch fallen trunk 5 shared crouch crossing; exit distance=1.33
+PASS Crouch fallen trunk 7 shared crouch crossing; exit distance=1.32
+PASS Crouch fallen trunk 9 shared crouch crossing; exit distance=1.34
+PASS Jump fallen trunk 0 shared jump crossing; exit distance=1.32
+PASS Jump fallen trunk 10 shared jump crossing; exit distance=1.32
+PASS Jump fallen trunk 2 shared jump crossing; exit distance=1.31
+PASS Jump fallen trunk 4 shared jump crossing; exit distance=1.31
+PASS Jump fallen trunk 6 shared jump crossing; exit distance=1.30
+PASS Jump fallen trunk 8 shared jump crossing; exit distance=1.34

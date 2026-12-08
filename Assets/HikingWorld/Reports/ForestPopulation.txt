@@ -1,0 +1,3 @@
+Solid low-poly trees: 46411
+Grass/shrubs: 60900
+Spatial groups: 1450

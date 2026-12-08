@@ -169,3 +169,11 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Oversized Unity scenes and recovery data must be stored with Git LFS.
+Assets/Holotna/Mountain/Scenes/Demo.unity lfs
+Assets/Scenes/PGNew.unity lfs
+Assets/Scenes/Pengunungan_Forest_VR.unity lfs
+Assets/_Recovery/0 lfs
+Assets/_Recovery/0.unity lfs
+"Assets/_Recovery/0 (1).unity" lfs

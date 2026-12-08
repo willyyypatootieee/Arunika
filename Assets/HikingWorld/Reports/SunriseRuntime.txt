@@ -1,0 +1,22 @@
+2026-10-03T12:18:37
+PASS New expedition begins at 23:00 WIB (11 PM) on day 1
+PASS Title pauses clock and objectives
+PASS Objectives begin incomplete
+PASS Bottle and functional torch complete preparation
+PASS Litter packs out once and disappears
+PASS All five cleanup locations complete
+PASS Both bridge anchorage inspections complete survey
+PASS Three distinct wildlife observations recorded
+PASS Cave field note completes
+PASS Expedition starts at night with low-intensity moonlight
+PASS Nearby campsite lantern activates at night
+PASS Overnight rest advances to next day 04:45
+PASS Waiting for dawn remains on the same day
+PASS Simulation clock advances during gameplay
+PASS Ten seconds watching eastern dawn completes sunrise objective
+PASS Summit completes only after sunrise
+PASS MountainSky supported with no shader errors
+PASS AlpineGround supported with no shader errors
+PASS AlpineWater supported with no shader errors
+PASS Vegetation supported with no shader errors
+PASS FacetedLandscape supported with no shader errors

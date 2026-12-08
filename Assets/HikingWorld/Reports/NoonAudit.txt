@@ -1,0 +1,7 @@
+2026-10-02T11:50:24
+Arunika/Alpine Water: supported=True; errors=0
+Arunika/Alpine Ground: supported=True; errors=0
+Arunika/Vegetation: supported=True; errors=0
+Arunika/Mountain Cloud Sky: supported=True; errors=0
+Bridge walkable deck colliders=6
+Bridge grounded samples=6/6; blocked center samples=0

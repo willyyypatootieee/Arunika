@@ -1,0 +1,92 @@
+Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Prefabs/UNS_Spruce_02.prefab
+UNS_Spruce_02_LOD0 triangles=5114 bounds=Center: (0.05, 2.41, -0.02), Extents: (1.69, 2.50, 1.72) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Spruce_Tree_Branch texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png color=RGBA(0.320, 0.430, 0.220, 1.000)
+ UNS_Color_Palette texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png color=RGBA(1.000, 1.000, 1.000, 1.000)
+UNS_Spruce_02_LOD1 triangles=3225 bounds=Center: (0.05, 2.41, -0.02), Extents: (1.69, 2.50, 1.72) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Spruce_Tree_Branch texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png color=RGBA(0.320, 0.430, 0.220, 1.000)
+ UNS_Color_Palette texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png color=RGBA(1.000, 1.000, 1.000, 1.000)
+UNS_Spruce_02_LOD2 triangles=2078 bounds=Center: (0.05, 2.41, -0.02), Extents: (1.69, 2.50, 1.72) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Spruce_Tree_Branch texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png color=RGBA(0.320, 0.430, 0.220, 1.000)
+ UNS_Color_Palette texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png color=RGBA(1.000, 1.000, 1.000, 1.000)
+UNS_Spruce_02_LOD3 triangles=1383 bounds=Center: (0.05, 2.40, -0.02), Extents: (1.69, 2.51, 1.72) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Spruce_Tree_Branch texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png color=RGBA(0.320, 0.430, 0.220, 1.000)
+ UNS_Color_Palette texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png color=RGBA(1.000, 1.000, 1.000, 1.000)
+Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Prefabs/UNS_Grass.prefab
+UNS_Grass_LOD0 triangles=280 bounds=Center: (0.03, 0.22, -0.04), Extents: (1.00, 0.25, 0.98) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Grass texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Textures/UNS_Grass.png color=RGBA(0.520, 0.620, 0.200, 1.000)
+UNS_Grass_LOD1 triangles=172 bounds=Center: (0.00, 0.22, -0.02), Extents: (0.90, 0.25, 1.13) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Grass texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Textures/UNS_Grass.png color=RGBA(0.520, 0.620, 0.200, 1.000)
+UNS_Grass_LOD2 triangles=113 bounds=Center: (0.00, 0.21, -0.02), Extents: (0.95, 0.25, 1.13) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Grass texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Textures/UNS_Grass.png color=RGBA(0.520, 0.620, 0.200, 1.000)
+UNS_Grass_LOD3 triangles=75 bounds=Center: (0.00, 0.21, -0.02), Extents: (0.97, 0.25, 1.13) transform=1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+ UNS_Grass texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Textures/UNS_Grass.png color=RGBA(0.520, 0.620, 0.200, 1.000)
+LANDMARK Basecamp (-53.00, 10.22, -100.00)
+LANDMARK Pos1 (-125.00, 38.22, 40.00)
+LANDMARK Pos2 (-245.00, 112.22, 245.00)
+LANDMARK FireRegion (-365.00, 172.22, 455.00)
+LANDMARK Pos3 (-170.00, 242.22, 670.00)
+LANDMARK Grassland (45.00, 340.22, 840.00)
+LANDMARK Ridge (65.00, 438.22, 1040.00)
+LANDMARK Summit (145.00, 530.22, 1240.00)
+LANDMARK Lake (137.00, 16.31, -100.00)
+LANDMARK Waterfall (50.00, 27.43, -40.00)
+LANDMARK Lakeside Camp (192.00, 18.15, -86.00)
+LANDMARK Hidden Clearing (-295.00, 23.22, -135.00)
+LANDMARK West Lookout (-520.00, 70.22, 55.00)
+LANDMARK River Crossing (35.00, 47.89, 2.00)
+LANDMARK Tarn (140.00, 99.11, 120.00)
+LANDMARK Forest Shelter (-450.00, 108.15, 280.00)
+LANDMARK Dry Camp (-490.00, 173.15, 510.00)
+LANDMARK East Camp (305.00, 183.22, 560.00)
+LANDMARK Savanna Camp (325.00, 319.22, 855.00)
+LANDMARK Sunrise Spur (450.00, 354.11, 1040.00)
+LANDMARK Gua Embun (-310.00, 24.07, -105.00)
+LANDMARK Telaga Rimba (-260.87, 23.27, -176.53)
+LANDMARK Telaga Pakis (-464.24, 108.16, 258.50)
+TERRAIN Ground 04 04 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ Center: (-576.00, 72.65, -192.00), Extents: (64.00, 28.60, 64.00)
+TERRAIN Ground 05 04 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ Center: (-448.00, 36.38, -192.00), Extents: (64.00, 14.61, 64.00)
+TERRAIN Ground 06 04 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ Center: (-320.00, 24.35, -192.00), Extents: (64.00, 3.70, 64.00)

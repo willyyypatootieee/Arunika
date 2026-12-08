@@ -1,0 +1,26 @@
+2026-10-04T11:57:29 XR Editor simulation
+PASS Gameplay scene starts independently from standalone main menu
+PASS Correct pointer raycaster and canvas mode
+PASS Journal navigation opens
+PASS Wildlife guide includes all requested companion species
+PASS Field notes show objective progress
+PASS Destination scrollbar available for drag and tracked pointers
+PASS Journal scroll moves destination list
+PASS Selecting destination previews details before travel
+PASS Settings slider changes active resolution
+PASS Begin restores gameplay input and time
+PASS XR uses enlarged single-column menu
+PASS Table Senter pickup equips actual scene item in hotbar
+PASS Senter light and preparation objective activate
+PASS Hotbar brightness 1 selects increasing lamp intensity
+PASS Hotbar brightness 2 selects increasing lamp intensity
+PASS Hotbar brightness 3 selects increasing lamp intensity
+PASS Hotbar equipment and placement icons exist
+PASS 34 cm Senter geometry and beam share forward axis
+PASS Senter switches off
+PASS Packing hides Senter and extinguishes light
+PASS Hotbar re-equips same Senter
+PASS Menu blocks equipment commands and pauses time
+PASS Brighter moonlight preserves night start
+PASS Icon hotbar corners fit viewport
+PASS Journal sheet fits inside safe area

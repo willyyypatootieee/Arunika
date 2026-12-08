@@ -1,0 +1,7 @@
+PASS Jump button wins UI raycast
+PASS Touch pointer jump apex 0.79 m
+PASS Touch crouch button
+PASS Touch control count 10
+PASS Touch journal opens
+PASS Inventory close wins touch raycast
+PASS Touch closes inventory and restores controls

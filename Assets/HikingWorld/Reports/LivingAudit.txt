@@ -1,0 +1,19 @@
+2026-10-03T17:13:40
+PASS Deer 60 / animated=60
+PASS Chicken 40 / animated=40
+PASS Dog 12 / animated=12
+PASS Kitty 12 / animated=12
+PASS Horse 12 / animated=12
+PASS No tiger or penguin wildlife placed
+PASS Senter table object with initially disabled spotlight
+PASS Player hotbar wired
+PASS Senter supported on table; gap 0.025
+PASS Telaga Damar destination wired
+PASS Telaga Senja destination wired
+PASS Gua Damar destination wired
+PASS Gua Embun intentional crouch section 9 has crouching clearance
+PASS Gua Embun intentional crouch section 10 has crouching clearance
+PASS Gua Embun intentional crouch section 11 has crouching clearance
+PASS Gua Embun standing samples 48/48 supported, 0 blocked
+PASS Gua Damar standing samples 15/15 supported, 0 blocked
+PASS Vegetation instancing materials valid: invalid regions 0

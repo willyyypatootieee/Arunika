@@ -1,0 +1,13 @@
+2026-10-03T12:15:14
+Crouch fallen trunk 1: bottom=1.28 top=1.86 standingBlocked=True crouchBlocked=False route=02 Long forest approach
+Crouch fallen trunk 11: bottom=1.28 top=1.86 standingBlocked=True crouchBlocked=False route=13 Fire region north exit
+Crouch fallen trunk 3: bottom=1.28 top=1.86 standingBlocked=True crouchBlocked=False route=04 Lake east bank
+Crouch fallen trunk 5: bottom=1.28 top=1.86 standingBlocked=True crouchBlocked=False route=07 Pos1 normal ascent
+Crouch fallen trunk 7: bottom=1.28 top=1.86 standingBlocked=True crouchBlocked=False route=09 Rocky shortcut
+Crouch fallen trunk 9: bottom=1.28 top=1.86 standingBlocked=True crouchBlocked=False route=11 Dry woodland loop
+Jump fallen trunk 0: bottom=0.00 top=0.50 standingBlocked=True crouchBlocked=True route=01 Basecamp to Pos1
+Jump fallen trunk 10: bottom=0.00 top=0.50 standingBlocked=True crouchBlocked=True route=12 Western escape trail
+Jump fallen trunk 2: bottom=0.00 top=0.50 standingBlocked=True crouchBlocked=True route=03 Lake approach
+Jump fallen trunk 4: bottom=0.00 top=0.50 standingBlocked=True crouchBlocked=True route=06 Waterfall forest link
+Jump fallen trunk 6: bottom=0.00 top=0.50 standingBlocked=True crouchBlocked=True route=08 Western scenic route
+Jump fallen trunk 8: bottom=0.00 top=0.50 standingBlocked=True crouchBlocked=True route=10 Fire region approach

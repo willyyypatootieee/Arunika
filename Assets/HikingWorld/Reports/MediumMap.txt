@@ -1,0 +1,4 @@
+Footprint 1280 x 1664 metres, 2.13 km² (previous 5.31 km²).
+Removed terrain chunks 194; removed outer vegetation sectors 2287; retained vegetation instances 13616; removed far-trail trunk colliders 11257
+Vegetation view distances 65m ground cover / 420m trees, further scaled by profile. LOD thresholds 18m / 65m. Vegetation shadows disabled.
+Added cave shelter loop, lake stepping stones, field discoveries, friendly animal pet/follow interactions and field-journal HUD.

@@ -1,0 +1,4 @@
+PASS W input moved 2.47 m
+PASS F3 enabled debug flight
+PASS F3 restored walking collision
+PASS E ray interaction pets nearby animal

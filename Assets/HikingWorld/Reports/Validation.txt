@@ -1,0 +1,23 @@
+Basecamp ground=(-53.00, 10.07, -100.00) slope=0
+Pos1 ground=(-125.00, 38.07, 40.00) slope=0
+Pos2 ground=(-245.00, 112.07, 245.00) slope=0
+FireRegion ground=(-365.00, 172.07, 455.00) slope=0
+Pos3 ground=(-170.00, 242.07, 670.00) slope=0
+Grassland ground=(45.00, 340.07, 840.00) slope=0
+Ridge ground=(65.00, 438.07, 1040.00) slope=0
+Summit ground=(145.00, 530.07, 1240.00) slope=0
+Lake ground=(137.00, 16.16, -100.00) slope=0.7222635
+Waterfall ground=(50.00, 27.28, -40.00) slope=34.78561
+Lakeside Camp ground=(192.00, 18.00, -86.00) slope=0.1643245
+Hidden Clearing ground=(-295.00, 23.07, -135.00) slope=0
+West Lookout ground=(-520.00, 70.07, 55.00) slope=0
+River Crossing ground=(35.00, 46.81, 2.00) slope=18.03234
+Tarn ground=(140.00, 98.96, 120.00) slope=51.12601
+Forest Shelter ground=(-450.00, 108.00, 280.00) slope=0.08392937
+Dry Camp ground=(-490.00, 173.00, 510.00) slope=0
+East Camp ground=(305.00, 183.07, 560.00) slope=0
+Savanna Camp ground=(325.00, 319.07, 855.00) slope=0
+Sunrise Spur ground=(450.00, 353.96, 1040.00) slope=6.67453
+Gua Embun ground=(-310.00, 23.82, -105.00) slope=4.127728
+Transforms 8070; Renderer components 4538; regional vegetation groups 1450
+Active listeners 1; errors 0

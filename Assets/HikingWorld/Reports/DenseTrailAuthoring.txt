@@ -1,0 +1,2 @@
+2026-10-03T12:14:18
+Start corrected to 23:00 WIB (11 PM). Restored 437958 terrain vertices from pre-gully mesh. Added 32645 trees and 22289 understory bushes in spatially culled instanced cells. Added 12 authored jump/crouch fallen-log challenges.

@@ -1,0 +1,4 @@
+Moved obstructing art props: 13
+Added near-route trees: 5068
+Added understory instances: 15200
+Cliff outcrops: 52

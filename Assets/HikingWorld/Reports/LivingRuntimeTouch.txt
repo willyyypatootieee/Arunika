@@ -1,0 +1,37 @@
+2026-10-04T11:41:39 Touch Editor simulation
+PASS Gameplay scene starts independently from standalone main menu
+PASS Correct pointer raycaster and canvas mode
+PASS Open field guide wins UI raycast
+PASS Journal navigation opens
+PASS Journal wildlife tab wins UI raycast
+PASS Wildlife guide includes all requested companion species
+PASS Journal notes tab wins UI raycast
+PASS Field notes show objective progress
+PASS Journal places tab wins UI raycast
+PASS Destination 1 wins UI raycast
+PASS Destination scrollbar available for drag and tracked pointers
+PASS Journal scroll moves destination list
+PASS Selecting destination previews details before travel
+PASS Journal back wins UI raycast
+PASS Open graphics wins UI raycast
+PASS Settings slider changes active resolution
+PASS Begin expedition wins UI raycast
+PASS Begin restores gameplay input and time
+PASS Table Senter pickup equips actual scene item in hotbar
+PASS Senter light and preparation objective activate
+PASS Senter brightness 1 wins UI raycast
+PASS Hotbar brightness 1 selects increasing lamp intensity
+PASS Senter brightness 2 wins UI raycast
+PASS Hotbar brightness 2 selects increasing lamp intensity
+PASS Senter brightness 3 wins UI raycast
+PASS Hotbar brightness 3 selects increasing lamp intensity
+PASS Hotbar equipment and placement icons exist
+PASS 34 cm Senter geometry and beam share forward axis
+PASS Senter switches off
+PASS Packing hides Senter and extinguishes light
+PASS Hotbar re-equips same Senter
+PASS Menu blocks equipment commands and pauses time
+PASS Place restores table object, collider and empty hotbar
+PASS Placed Senter can be picked up again
+PASS Brighter moonlight preserves night start
+PASS Journal sheet fits inside safe area

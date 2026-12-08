@@ -1,0 +1,10 @@
+0.2 FPS   5135.7 ms   p95 27500.9 ms
+Desktop Debug · VRLow · focused
+IDLE · 0.0 m/s · grounded True
+Position (-53.0, 11.9, -100.0) · altitude 1162 m
+Basecamp · cave 0/3
+Held: —
+Push/pull: —
+Target: —
+Loader: none | HMD False | L False R False
+Vegetation: 70 cells / 71 draws / 5142 instances

@@ -1,0 +1,14 @@
+---
+Language: CSharp
+BasedOnStyle: Microsoft
+IndentWidth: 4
+ColumnLimit: 120
+BreakBeforeBraces: Allman
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortBlocksOnASingleLine: Never
+AllowShortFunctionsOnASingleLine: None
+InsertBraces: true
+ReflowComments: false
+SortUsingDeclarations: false
+NamespaceIndentation: All
+...

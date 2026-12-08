@@ -1,0 +1,5 @@
+Runtime Update sampling, Editor Game view, 2026-10-04T11:49:49
+Frames 787; average 19.09 ms; median 18.30 ms; p95 23.99 ms
+16.67ms budget: 28/787 frames. Focused frames: 259/787.
+Resolution 1280x720; GPU Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2); profile VRLow; adaptive 0.90; trees/grass draws 177.
+Editor evidence only; no physical-headset or player-build performance claim.

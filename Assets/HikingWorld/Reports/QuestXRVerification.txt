@@ -1,0 +1,30 @@
+Quest XR simulator regression 2026-10-27T06:49:13
+PASS Main menu starts in XR Simulator with world-space canvas
+PASS Main menu tracked-pointer raycaster and XR UI input module
+PASS UI button available: Mulai pendakian
+PASS Tracked XR ray reaches button: Mulai pendakian
+PASS Character customization page opens
+PASS Departure button exists
+PASS Loading page activates before asynchronous gameplay load
+PASS Menu and loading transition into PGNew XR gameplay
+PASS Gameplay starts without duplicate title screen or paused time
+PASS Gameplay HUD has XR input module and tracked world-space canvas
+PASS XR character capsule settles on basecamp ground
+PASS Simulated left thumbstick walks 1.58 m
+PASS Simulated right A button jumps 0.42 m
+PASS Simulated right B button crouches and lowers collision capsule: crouched=True, input=True, before=1.48, after=0.83, head=0.00, offset=0.71
+PASS Second B press restores standing capsule
+PASS UI button available: Settings toggle
+PASS Tracked XR ray reaches button: Settings toggle
+PASS HUD menu click pauses gameplay
+PASS UI button available: Begin expedition
+PASS Tracked XR ray reaches button: Begin expedition
+PASS Resume button restores gameplay and locomotion
+PASS UI button available: Journal toggle
+PASS Tracked XR ray reaches button: Journal toggle
+PASS HUD journal button opens journal
+PASS UI button available: Return title
+PASS Tracked XR ray reaches button: Return title
+PASS Return to title preserves XR menu and clears pause
+NOTE UI clicks use EventSystem pointer dispatch; physical controller ray targeting is not certified.
+COMPLETED: 0 failures

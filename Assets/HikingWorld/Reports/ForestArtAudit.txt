@@ -1,0 +1,60 @@
+Assets/Holotna/Mountain/Prefabs/Tree01A.prefab
+  Tree01_LOD0: 795 vertices; 760 triangles; bounds Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47); local (1.00, 1.00, 1.00)
+    Assets/Holotna/Mountain/Materials/Leaf01A.mat shader=Shader Graphs/VegetationMultiColor texture=
+    Assets/Holotna/Mountain/Materials/Trunk01A.mat shader=Shader Graphs/VegetationSingleColor texture=
+  Tree01_LOD1: 513 vertices; 368 triangles; bounds Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47); local (1.00, 1.00, 1.00)
+    Assets/Holotna/Mountain/Materials/Leaf01A.mat shader=Shader Graphs/VegetationMultiColor texture=
+    Assets/Holotna/Mountain/Materials/Trunk01A.mat shader=Shader Graphs/VegetationSingleColor texture=
+  Tree01_LOD2: 331 vertices; 176 triangles; bounds Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47); local (1.00, 1.00, 1.00)
+    Assets/Holotna/Mountain/Materials/Leaf01A.mat shader=Shader Graphs/VegetationMultiColor texture=
+    Assets/Holotna/Mountain/Materials/Trunk01A.mat shader=Shader Graphs/VegetationSingleColor texture=
+Assets/Holotna/Mountain/Prefabs/Tree01B.prefab
+  Tree01_LOD0: 795 vertices; 760 triangles; bounds Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47); local (1.00, 1.00, 1.00)
+    Assets/Holotna/Mountain/Materials/Leaf01B.mat shader=Shader Graphs/VegetationMultiColor texture=
+    Assets/Holotna/Mountain/Materials/Trunk01B.mat shader=Shader Graphs/VegetationSingleColor texture=
+  Tree01_LOD1: 513 vertices; 368 triangles; bounds Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47); local (1.00, 1.00, 1.00)
+    Assets/Holotna/Mountain/Materials/Leaf01B.mat shader=Shader Graphs/VegetationMultiColor texture=
+    Assets/Holotna/Mountain/Materials/Trunk01B.mat shader=Shader Graphs/VegetationSingleColor texture=
+  Tree01_LOD2: 331 vertices; 176 triangles; bounds Center: (-0.01, 3.69, 0.04), Extents: (2.56, 3.86, 2.47); local (1.00, 1.00, 1.00)
+    Assets/Holotna/Mountain/Materials/Leaf01B.mat shader=Shader Graphs/VegetationMultiColor texture=
+    Assets/Holotna/Mountain/Materials/Trunk01B.mat shader=Shader Graphs/VegetationSingleColor texture=
+Assets/URP GanzSe Free Camping Props/Prefabs/FCP__Tree_Type1_Color1.prefab
+  FCP__Tree_Type1_Color1: 57418 vertices; 19226 triangles; bounds Center: (0.21, 4.42, 0.51), Extents: (3.76, 4.51, 3.32); local (1.00, 1.00, 1.00)
+    Assets/URP GanzSe Free Camping Props/Material/Base Palette Material URP.mat shader=Universal Render Pipeline/Lit texture=Assets/URP GanzSe Free Camping Props/Material/Base Palette Texture URP.png
+Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Prefabs/UNS_Spruce_01.prefab
+  UNS_Spruce_01_LOD0: 24972 vertices; 9730 triangles; bounds Center: (-0.22, 6.08, 0.00), Extents: (3.95, 6.23, 4.03); local (1.00, 1.00, 1.00)
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Materials/UNS_Spruce_Tree_Branch.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Materials/UNS_Color_Palette.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png
+  UNS_Spruce_01_LOD1: 17243 vertices; 6135 triangles; bounds Center: (-0.22, 6.08, 0.00), Extents: (3.95, 6.24, 4.03); local (1.00, 1.00, 1.00)
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Materials/UNS_Spruce_Tree_Branch.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Materials/UNS_Color_Palette.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png
+  UNS_Spruce_01_LOD2: 11516 vertices; 3956 triangles; bounds Center: (-0.22, 6.06, 0.00), Extents: (3.95, 6.26, 4.03); local (1.00, 1.00, 1.00)
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Materials/UNS_Spruce_Tree_Branch.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Materials/UNS_Color_Palette.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png
+  UNS_Spruce_01_LOD3: 7697 vertices; 2634 triangles; bounds Center: (-0.22, 6.05, 0.00), Extents: (3.95, 6.28, 4.03); local (1.00, 1.00, 1.00)
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Materials/UNS_Spruce_Tree_Branch.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Textures/UNS_Spruce_Tree_Branch.png
+    Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Materials/UNS_Color_Palette.mat shader=Universal Render Pipeline/Lit texture=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Shared/Palettes/Textures/UNS_Color_Palette.png
+WATER Connected descending mountain stream bounds Center: (46.00, 51.50, 13.50), Extents: (63.04, 44.50, 98.50) materials Assets/HikingWorld/Materials/Arunika Mountain lake deep teal.mat,Assets/HikingWorld/Materials/Arunika Mountain lake turquoise margin.mat
+WATER Upper cirque lake bounds Center: (-13.53, 56.00, 29.25), Extents: (15.65, 0.00, 12.30) materials Assets/HikingWorld/Materials/Arunika Mountain lake deep teal.mat,Assets/HikingWorld/Materials/Arunika Mountain lake turquoise margin.mat
+WATER Middle hanging lake bounds Center: (17.62, 33.00, -17.63), Extents: (17.29, 0.00, 11.04) materials Assets/HikingWorld/Materials/Arunika Mountain lake deep teal.mat,Assets/HikingWorld/Materials/Arunika Mountain lake turquoise margin.mat
+WATER Eastern glacial basin bounds Center: (94.73, 7.00, -81.72), Extents: (36.90, 0.00, 45.30) materials Assets/HikingWorld/Materials/Arunika Mountain lake deep teal.mat,Assets/HikingWorld/Materials/Arunika Mountain lake turquoise margin.mat
+WATER Highland tarn bounds Center: (106.83, 96.00, 111.39), Extents: (23.44, 0.00, 17.10) materials Assets/HikingWorld/Materials/Arunika Mountain lake deep teal.mat,Assets/HikingWorld/Materials/Arunika Mountain lake turquoise margin.mat
+WATER Cascade whitewater and plunge foam bounds Center: (47.22, 51.49, 13.79), Extents: (55.96, 44.42, 85.71) materials Assets/HikingWorld/Materials/Arunika Natural cascade foam.mat
+VEGETATION Grass sector 16 29 L0 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=2 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 16 29 L1 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=2 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 16 29 L2 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD2 count=2 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 19 13 L0 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=4 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 19 13 L1 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=4 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 19 13 L2 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD2 count=4 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 08 32 L0 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=13 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 08 32 L1 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=13 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 08 32 L2 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD2 count=13 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Woodland sector 20 17 L0 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Models/UNS_Spruce_01.fbx:Spruce 1_LOD1 count=20 mats=Assets/HikingWorld/Materials/Arunika UNS_Spruce_Tree_Branch tree.mat,Assets/HikingWorld/Materials/Arunika UNS_Color_Palette tree.mat
+VEGETATION Woodland sector 20 17 L1 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Models/UNS_Spruce_01.fbx:Spruce 1_LOD1 count=20 mats=Assets/HikingWorld/Materials/Arunika UNS_Spruce_Tree_Branch tree.mat,Assets/HikingWorld/Materials/Arunika UNS_Color_Palette tree.mat
+VEGETATION Woodland sector 20 17 L2 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Trees/Fir/Models/UNS_Spruce_01.fbx:Spruce 1_LOD2 count=20 mats=Assets/HikingWorld/Materials/Arunika UNS_Spruce_Tree_Branch tree.mat,Assets/HikingWorld/Materials/Arunika UNS_Color_Palette tree.mat
+VEGETATION Shrub sector 20 18 L0 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Bushes/Models/UNS_Bush.fbx:Bush_LOD1 count=3 mats=Assets/HikingWorld/Materials/Arunika UNS_Bush_Leaves grass.mat
+VEGETATION Shrub sector 20 18 L1 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Bushes/Models/UNS_Bush.fbx:Bush_LOD1 count=3 mats=Assets/HikingWorld/Materials/Arunika UNS_Bush_Leaves grass.mat
+VEGETATION Shrub sector 20 18 L2 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Bushes/Models/UNS_Bush.fbx:Bush_LOD2 count=3 mats=Assets/HikingWorld/Materials/Arunika UNS_Bush_Leaves grass.mat
+VEGETATION Grass sector 11 15 L0 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=69 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 11 15 L1 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD1 count=69 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat
+VEGETATION Grass sector 11 15 L2 mesh=Assets/InnerverseInteractive/Ultimate Nature – Starter/Environment/Vegetation/Grass/Models/UNS_Grass.fbx:Grass_LOD2 count=69 mats=Assets/HikingWorld/Materials/Arunika UNS_Grass grass.mat

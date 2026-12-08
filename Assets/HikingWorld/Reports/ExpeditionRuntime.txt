@@ -1,0 +1,14 @@
+2026-10-02T20:13:05 Desktop Debug
+PASS Title precedes gameplay and freezes simulation
+PASS Settings reachable before starting
+PASS Resolution slider changes runtime pipeline scale
+PASS Forest slider changes actual culling range
+PASS Audio slider changes listener volume
+PASS Shadow toggle controls pipeline shadow range
+PASS Back to title keeps input blocked
+PASS Begin releases pause and gameplay
+PASS Pause menu freezes simulation
+PASS Field guide exposes cave and destination list
+PASS Resume restores gameplay
+PASS Large lake destination registered
+Device=PC; frame target=60; total wildlife=116

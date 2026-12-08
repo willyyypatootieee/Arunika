@@ -1,0 +1,7 @@
+2026-10-04T02:38:09 Editor simulation
+PASS Customization buttons change all three appearance choices
+PASS Exactly one variant per category visible
+PASS Appearance persists to a fresh character instance
+PASS Standalone menu canvas uses requested device mode
+PASS Character uses valid humanoid avatar and playing animation
+PASS Character menu fits safe area

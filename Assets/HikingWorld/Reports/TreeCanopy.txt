@@ -1,0 +1,24 @@
+01 LOD 0: Spruce 1_LOD0, vertices=24972, bounds=Center: (-0.22, 6.08, 0.00), Extents: (3.95, 6.23, 4.03), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=7672, uv=0.00,0.00 to 0.99,1.00
+submesh 1: triangles=2058, uv=0.32,0.72 to 0.32,0.73
+01 LOD 1: Spruce 1_LOD1, vertices=17243, bounds=Center: (-0.22, 6.08, 0.00), Extents: (3.95, 6.24, 4.03), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=5586, uv=0.00,0.00 to 0.99,1.00
+submesh 1: triangles=549, uv=0.32,0.72 to 0.32,0.73
+01 LOD 2: Spruce 1_LOD2, vertices=11516, bounds=Center: (-0.22, 6.06, 0.00), Extents: (3.95, 6.26, 4.03), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=3633, uv=0.00,-0.01 to 0.99,1.00
+submesh 1: triangles=323, uv=0.32,0.72 to 0.32,0.73
+01 LOD 3: Spruce 1_LOD3, vertices=7697, bounds=Center: (-0.22, 6.05, 0.00), Extents: (3.95, 6.28, 4.03), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=2325, uv=0.00,-0.01 to 0.99,1.00
+submesh 1: triangles=309, uv=0.32,0.72 to 0.32,0.73
+02 LOD 0: Spruce 2_LOD0, vertices=6856, bounds=Center: (0.05, 2.41, -0.02), Extents: (1.69, 2.50, 1.72), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=2232, uv=0.00,0.00 to 0.99,1.00
+submesh 1: triangles=2882, uv=0.32,0.72 to 0.32,0.73
+02 LOD 1: Spruce 2_LOD1, vertices=4868, bounds=Center: (0.05, 2.41, -0.02), Extents: (1.69, 2.50, 1.72), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=2101, uv=0.00,0.00 to 0.99,1.00
+submesh 1: triangles=1124, uv=0.32,0.72 to 0.32,0.73
+02 LOD 2: Spruce 2_LOD2, vertices=3623, bounds=Center: (0.05, 2.41, -0.02), Extents: (1.69, 2.50, 1.72), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=1484, uv=0.00,-0.01 to 0.99,1.00
+submesh 1: triangles=594, uv=0.32,0.72 to 0.32,0.73
+02 LOD 3: Spruce 2_LOD3, vertices=2742, bounds=Center: (0.05, 2.40, -0.02), Extents: (1.69, 2.51, 1.72), mats=UNS_Spruce_Tree_Branch,UNS_Color_Palette
+submesh 0: triangles=890, uv=0.00,-0.01 to 0.99,1.00
+submesh 1: triangles=493, uv=0.32,0.72 to 0.32,0.73

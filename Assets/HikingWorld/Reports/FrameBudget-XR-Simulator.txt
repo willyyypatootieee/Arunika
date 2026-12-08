@@ -1,0 +1,4 @@
+Runtime Update sampling, Editor Game view, 2026-09-29T23:20:51
+Frames 16; average 1000.73 ms; median 1001.01 ms; p95 1002.26 ms
+16.67ms budget: 0/16 frames. Focused: False.
+Editor evidence only; no physical-headset or player-build performance claim.

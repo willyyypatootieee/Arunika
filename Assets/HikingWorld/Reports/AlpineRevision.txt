@@ -1,0 +1,9 @@
+Relief: 527511 mesh vertices adjusted; maximum delta 54.7 m; shared normals welded across chunk seams.
+Trails: 25 ribbons narrowed with smoothly irregular edges; camp and junction approaches retained.
+Trees: 51301 replaced with two textured layered silhouettes; near/mid/far vendor LODs, narrower crowns and varied height.
+Continuous grass: 346251 additional tufts in 2019 small culling cells; 2.15 m jittered lattice; paths/camps/water excluded.
+Optional Pos3 scramble: 11 collidable natural footholds beside the main route.
+Finish: 21 standalone tree renderers replaced; nonperiodic-looking seamless detail; trail edges reseated; skirt seam and normals joined.
+Trail conformance: 20330 short surface segments, slope-limited raised approaches.
+Dense route samples: moved 6 obstructing prop/wildlife roots away from walking corridor.
+Dense route samples: moved 2 obstructing prop/wildlife roots away from walking corridor.

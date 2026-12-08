@@ -1,0 +1,121 @@
+LANDMARK Basecamp: (-53.00, 10.22, -100.00)
+LANDMARK Pos1: (-125.00, 38.22, 40.00)
+LANDMARK Pos2: (-245.00, 112.22, 245.00)
+LANDMARK FireRegion: (-365.00, 172.22, 455.00)
+LANDMARK Pos3: (-170.00, 242.22, 670.00)
+LANDMARK Grassland: (45.00, 340.22, 840.00)
+LANDMARK Ridge: (65.00, 438.22, 1040.00)
+LANDMARK Summit: (145.00, 530.22, 1240.00)
+LANDMARK Lake: (137.00, 16.31, -100.00)
+LANDMARK Waterfall: (50.00, 27.43, -40.00)
+LANDMARK Lakeside Camp: (192.00, 18.15, -86.00)
+LANDMARK Hidden Clearing: (-295.00, 23.22, -135.00)
+LANDMARK West Lookout: (-520.00, 70.22, 55.00)
+LANDMARK River Crossing: (35.00, 47.89, 2.00)
+LANDMARK Tarn: (140.00, 99.11, 120.00)
+LANDMARK Forest Shelter: (-450.00, 108.15, 280.00)
+LANDMARK Dry Camp: (-490.00, 173.15, 510.00)
+LANDMARK East Camp: (305.00, 183.22, 560.00)
+LANDMARK Savanna Camp: (325.00, 319.22, 855.00)
+LANDMARK Sunrise Spur: (450.00, 354.11, 1040.00)
+LANDMARK Gua Embun: (-310.00, 24.07, -105.00)
+LANDMARK Telaga Rimba: (-260.87, 23.27, -176.53)
+LANDMARK Telaga Pakis: (-464.24, 108.16, 258.50)
+LANDMARK Canopy Bridge: (305.00, 183.40, 560.00)
+ANIMAL Chicken_001 2 habitat 17: (16.50, 337.35, 841.33) animator=Chicken
+ANIMAL Chicken_001 2 grove 11: (-146.34, 241.83, 663.94) animator=Chicken
+ANIMAL Deer_001 3 grove 8: (-116.11, 38.38, 53.18) animator=Deer
+ANIMAL Deer_001 8: (328.92, 183.14, 579.91) animator=Deer
+ANIMAL Chicken_001 1 grove 12: (65.84, 339.88, 854.07) animator=Chicken
+ANIMAL Chicken_001 1 grove 2: (-229.65, 111.98, 239.89) animator=Chicken
+ANIMAL Deer_001 9 grove 16: (-238.18, 111.97, 235.05) animator=Deer
+ANIMAL Deer_001 9 habitat 24: (-468.50, 108.18, 284.02) animator=Deer
+ANIMAL Deer_001 4 grove 0: (-36.51, 10.02, -94.94) animator=Deer
+ANIMAL Deer_001 6 grove 7 habitat 29: (-443.08, 107.31, 239.92) animator=Deer
+ANIMAL Deer_001 7: (326.12, 183.15, 580.03) animator=Deer
+ANIMAL Deer_001 4 habitat 26: (-229.45, 22.73, -178.20) animator=Deer
+ANIMAL Deer_001 7 grove 4 habitat 11: (-374.01, 172.97, 479.15) animator=Deer
+ANIMAL Deer_001 3 habitat 4: (-149.09, 37.98, 26.17) animator=Deer
+ANIMAL Deer_001 6 grove 17 habitat 16: (-184.16, 242.67, 645.96) animator=Deer
+ANIMAL Deer_001 8 grove 15: (-113.33, 38.02, 29.27) animator=Deer
+ANIMAL Deer_001 5: (-275.12, 23.12, -122.98) animator=Deer
+ANIMAL Deer_001 7 grove 14 habitat 7: (-261.27, 112.15, 256.52) animator=Deer
+ANIMAL Chicken_001 2 grove 1 habitat 21: (-464.56, 108.11, 280.01) animator=Chicken
+ANIMAL Deer_001 8 habitat 18: (30.96, 340.05, 844.97) animator=Deer
+ANIMAL Deer_001 6 habitat 9: (-334.03, 171.65, 447.20) animator=Deer
+ANIMAL Chicken_001 2: (-71.03, 10.10, -72.02) animator=Chicken
+ANIMAL Deer_001 4 grove 10: (-354.13, 172.02, 470.89) animator=Deer
+ANIMAL Deer_001 4 grove 10 habitat 14: (-181.67, 242.35, 679.20) animator=Deer
+ANIMAL Chicken_001 0: (-81.03, 10.27, -72.03) animator=Chicken
+ANIMAL Deer_001 5 grove 3: (-341.37, 172.07, 466.97) animator=Deer
+ANIMAL Deer_001 3 habitat 30: (-456.69, 107.52, 244.77) animator=Deer
+ANIMAL Deer_001 4: (-279.05, 23.05, -122.89) animator=Deer
+ANIMAL Deer_001 6 grove 17: (-343.13, 172.03, 463.85) animator=Deer
+ANIMAL Deer_001 9 grove 16 habitat 19: (62.61, 340.17, 861.89) animator=Deer
+ANIMAL Chicken_001 2 grove 1: (-109.03, 38.06, 26.94) animator=Chicken
+ANIMAL Chicken_001 0 habitat 22: (-441.41, 108.19, 289.12) animator=Chicken
+ANIMAL Deer_001 6 grove 7: (-32.73, 10.03, -89.87) animator=Deer
+ANIMAL Deer_001 5 habitat 27: (-244.61, 22.95, -175.82) animator=Deer
+ANIMAL Deer_001 8 grove 5: (66.98, 339.90, 858.79) animator=Deer
+ANIMAL Deer_001 5 grove 3 habitat 8: (-265.80, 111.66, 237.27) animator=Deer
+ANIMAL Chicken_001 1 grove 12 habitat 23: (-442.51, 108.48, 297.58) animator=Chicken
+ANIMAL Chicken_001 1: (-75.99, 10.17, -71.96) animator=Chicken
+ANIMAL Deer_001 8 grove 15 habitat 10: (-341.81, 172.01, 462.11) animator=Deer
+ANIMAL Chicken_001 1 habitat 13: (-139.00, 242.90, 678.01) animator=Chicken
+ANIMAL Deer_001 4 grove 0 habitat 31: (-465.79, 107.72, 246.28) animator=Deer
+ANIMAL Chicken_001 2 grove 11 habitat 6: (-216.22, 112.55, 250.81) animator=Chicken
+ANIMAL Deer_001 4 grove 0 habitat 5: (-221.58, 112.62, 254.84) animator=Deer
+ANIMAL Deer_001 7 grove 4: (-160.42, 242.09, 667.86) animator=Deer
+ANIMAL Deer_001 6 grove 7 habitat 3: (-129.28, 38.59, 62.82) animator=Deer
+ANIMAL Deer_001 5 habitat 1: (-144.35, 38.21, 52.74) animator=Deer
+ANIMAL Deer_001 8 grove 5 habitat 15: (-153.67, 242.48, 682.88) animator=Deer
+ANIMAL Deer_001 7 grove 14: (-30.18, 10.03, -95.91) animator=Deer
+ANIMAL Deer_001 9: (332.10, 183.15, 579.94) animator=Deer
+ANIMAL Chicken_001 0 grove 9: (-224.71, 111.90, 238.01) animator=Chicken
+ANIMAL Chicken_001 0 grove 9 habitat 28: (-241.15, 22.95, -183.52) animator=Chicken
+ANIMAL Chicken_001 2 grove 11 habitat 32: (-462.80, 107.70, 245.42) animator=Chicken
+ANIMAL Deer_001 7 habitat 12: (-366.09, 172.36, 424.97) animator=Deer
+ANIMAL Deer_001 3 grove 8 habitat 20: (42.68, 340.15, 852.95) animator=Deer
+ANIMAL Chicken_001 1 grove 2 habitat 25: (-241.84, 23.07, -195.74) animator=Chicken
+ANIMAL Chicken_001 0 grove 9 habitat 2: (-147.63, 38.57, 55.79) animator=Chicken
+ANIMAL Deer_001 3: (-282.99, 23.03, -123.12) animator=Deer
+ANIMAL Deer_001 6: (-271.11, 23.17, -122.95) animator=Deer
+WATER Connected descending mountain stream: Center: (46.00, 50.32, 13.50), Extents: (63.04, 44.50, 98.50) verts=2364
+(90.34, 5.82, -85.00)
+(90.23, 5.82, -84.50)
+(97.47, 5.82, -84.50)
+(90.34, 5.82, -85.00)
+(97.47, 5.82, -84.50)
+(97.66, 5.82, -85.00)
+(90.23, 5.82, -84.50)
+(90.10, 5.82, -84.00)
+(97.23, 5.82, -84.00)
+(90.23, 5.82, -84.50)
+(97.23, 5.82, -84.00)
+(97.47, 5.82, -84.50)
+(90.10, 5.82, -84.00)
+(89.97, 5.82, -83.50)
+(96.96, 5.82, -83.50)
+(90.10, 5.82, -84.00)
+(96.96, 5.82, -83.50)
+(97.23, 5.82, -84.00)
+(89.97, 5.82, -83.50)
+(89.81, 5.82, -83.00)
+(96.66, 5.82, -83.00)
+(89.97, 5.82, -83.50)
+(96.66, 5.82, -83.00)
+(96.96, 5.82, -83.50)
+WATER Upper cirque lake: Center: (-13.53, 54.90, 29.25), Extents: (11.89, 0.00, 9.35) verts=576
+WATER Middle hanging lake: Center: (17.62, 31.90, -17.63), Extents: (13.14, 0.00, 8.39) verts=576
+WATER Eastern glacial basin: Center: (94.73, 5.90, -81.72), Extents: (28.05, 0.00, 34.43) verts=576
+WATER Highland tarn: Center: (106.83, 94.90, 111.39), Extents: (17.82, 0.00, 12.99) verts=576
+WATER Telaga Rimba: Center: (-283.45, 22.70, -175.85), Extents: (18.22, 0.00, 23.12) verts=65
+WATER Telaga Pakis: Center: (-486.82, 106.88, 259.19), Extents: (18.22, 0.00, 23.12) verts=65
+GROUND 500: 220:181.5 / 240:164.7 / 260:168.4 / 280:172.5 / 300:174.0 / 320:174.9 / 340:168.1 / 360:171.9
+GROUND 520: 220:173.1 / 240:166.1 / 260:174.4 / 280:179.7 / 300:180.5 / 320:180.1 / 340:171.9 / 360:169.3
+GROUND 540: 220:174.8 / 240:176.0 / 260:182.4 / 280:182.1 / 300:182.5 / 320:182.7 / 340:172.4 / 360:168.0
+GROUND 560: 220:188.2 / 240:186.9 / 260:183.9 / 280:183.2 / 300:183.0 / 320:183.0 / 340:179.9 / 360:169.4
+GROUND 580: 220:193.2 / 240:190.4 / 260:187.7 / 280:184.6 / 300:183.5 / 320:183.2 / 340:183.0 / 360:174.8
+GROUND 600: 220:200.5 / 240:200.3 / 260:198.0 / 280:189.8 / 300:191.1 / 320:187.7 / 340:181.5 / 360:175.1
+GROUND 620: 220:214.2 / 240:214.0 / 260:204.5 / 280:196.7 / 300:213.0 / 320:202.7 / 340:182.7 / 360:176.1
+GROUND 640: 220:224.1 / 240:218.4 / 260:211.1 / 280:218.7 / 300:232.9 / 320:213.8 / 340:195.8 / 360:190.9

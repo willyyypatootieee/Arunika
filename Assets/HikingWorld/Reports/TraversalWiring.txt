@@ -1,0 +1,11 @@
+Revision exists: True
+Input wired: True
+Touch HUD wired: True
+XR refs: True
+Pushables: 5
+Cave checkpoints: 3
+Vegetation shader supported=True errors=0
+AlpineWater shader supported=True errors=0
+MountainSky shader supported=True errors=0
+Gua Embun · winding cavern (0.00, 0.00, 0.00)
+Gua Embun (-310.00, 24.07, -105.00)

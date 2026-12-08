@@ -1,0 +1,101 @@
+2026-10-01T22:05:07 · Atmosphere
+13:00 WIB: high tropical sun, cool skylight, short shadows, blue humid-distance haze; persistent settings and clock HUD wired.
+2026-10-01T22:05:50 · Foliage
+51301 trees / 474 cells: fine-needle atlas, 3D near/mid LOD, 8-triangle baked distant impostors. Disabled 0 overlapping legacy grass cells.
+2026-10-01T22:07:44 · Landform
+Smoothed 525522 duplicated terrain vertices, max +/-7m; route, prop, camp, cave and perimeter pins retained; vegetation reseated and normals welded.
+2026-10-01T22:08:17 · Water
+Grounded cascade rock banks: 88 reused basalt assets; cloned source water meshes; depth-tinted shores, directional falling flow and restrained sun highlights.
+2026-10-01T22:08:53 · Bridge and wildlife
+Canopy bridge: 46.2m, 6 bays, start=(305.00, 183.22, 560.00), end=(272.19, 189.70, 591.88), mean hollow 2.1m; 10 foliage instances cleared; walkable collision and XR teleport decks.
+Added 32 pettable animated animals in 8 proximity-activated habitats.
+2026-10-01T22:15:30 · Surface finish
+6 lake rims joined to surrounding ground; distant canopy color softened; bridge deck UV stretch removed.
+2026-10-02T10:28:56 · Recessed basins
+Recessed four source lakes, changed 3180 terrain vertices; real shoreline collision, smaller inset water surfaces, submerged overlapping stream panels and welded stream normals.
+2026-10-02T10:50:33 · Open needle canopy
+Updated 474 tree cells: open secondary twigs and fine separated needles, muted lighting, alpha-to-coverage; regenerated matching far impostors.
+2026-10-02T10:53:56 · Open needle canopy
+Updated 474 tree cells: open secondary twigs and fine separated needles, muted lighting, alpha-to-coverage; regenerated matching far impostors.
+2026-10-02T11:40:31 · Expedition landscape
+Added 58 animated companion animals in 10 proximity-controlled habitats.
+Expedition lake ~42 x 124m at (288.60, 181.30, 575.90); 707256 terrain vertices relaxed/sculpted; 271 submerged route triangles replaced by crossing; 1356 lakeside vegetation removed; 5698 larger mature trees.
+2026-10-02T11:44:11 · Contour shores and channel
+Upper cirque lake: fitted shoreline 742 water triangles, 248 sediment triangles.
+Middle hanging lake: fitted shoreline 789 water triangles, 250 sediment triangles.
+Eastern glacial basin: fitted shoreline 6007 water triangles, 2211 sediment triangles.
+Highland tarn: fitted shoreline 1732 water triangles, 286 sediment triangles.
+Telaga Rimba: fitted shoreline 3108 water triangles, 745 sediment triangles.
+Telaga Pakis: fitted shoreline 2714 water triangles, 907 sediment triangles.
+Telaga Arunika: fitted shoreline 3178 water triangles, 1790 sediment triangles.
+2026-10-02T11:50:05 · Legacy banks closed
+Four legacy lakes lowered into closed collidable banks; inset water perimeter buried under shore terrain, route promontories retained.
+2026-10-02T11:52:36 · Lake boardwalks
+Removed lake-crossing earth fins; 4 existing routes use elevated timber boardwalks over continuous basin water.
+2026-10-02T20:38:33 · Terrain relief 31
+Replaced four-band horizon rendering with 28-ring slope-matched foothills; retained existing boundary colliders and original horizon objects.
+Terrain relief: 76351 unique grid positions sculpted; maximum height change 33.04 m. 1415220 vegetation LOD entries reseated. Terrain meshes cloned; route centers, structures, lake interiors, cave and camps pinned.
+2026-10-02T20:42:43 · Terrain shoulders 32
+Refined 1868 basin shoulder grid points and smoothed horizon boundary derivatives; preserved waterline and walking routes.
+2026-10-02T20:47:18 · Terrain finish 33
+Grounded sediment overlays to revised collision; 123 reused shoreline basalt clusters; 1416162 vegetation LOD entries seated to exact triangle surface.
+2026-10-02T20:49:32 · Terrain shoreline 34
+Disabled 3 obsolete sediment overlay renderers; revised collidable terrain supplies shoreline surface.
+2026-10-03T12:14:18 · Dense trails 35
+Start corrected to 23:00 WIB (11 PM). Restored 437958 terrain vertices from pre-gully mesh. Added 32645 trees and 22289 understory bushes in spatially culled instanced cells. Added 12 authored jump/crouch fallen-log challenges.
+2026-10-03T12:17:24 · Dense trail finish 36
+Textured brown trail surfaces replace pale strips; asymmetric buried portal rocks and forested cave roof replace pillar row.
+2026-10-03T12:23:20 · Cave mouth and trail edges 37
+Joined exposed cave cover ends around arch openings; added irregular narrow terrain-fitted dirt/grass shoulders to trail surfaces.
+2026-10-03T12:25:56 · Cave slopes 38
+Replaced flat dark cave facade with sloping terrain aprons, leaving entrance corridors open; removed coincident backfaces from trail shoulders.
+2026-10-03T16:31:06 · Living camps 39
+Senter.glb normalized to 34 cm on the equipment table; shared pickup/hotbar/on-off/place commands, 32m shadow-free beam.
+Basecamp new animals: Chicken 5, Dog 2, Kitty 2, Deer 1
+Lakeside Camp new animals: Chicken 5, Dog 2, Kitty 2, Deer 1
+Pos1 new animals: Chicken 2, Dog 2, Kitty 2, Deer 3
+Forest Shelter new animals: Chicken 2, Dog 2, Kitty 2, Deer 3
+Dry Camp new animals: Chicken 2, Dog 2, Kitty 2, Deer 3
+East Camp new animals: 
+Savanna Camp new animals: Chicken 2, Dog 2, Kitty 2, Deer 3
+Telaga Rimba new animals: Chicken 2, Deer 3
+Telaga Pakis new animals: Chicken 2, Deer 3
+Added 66 animated, pettable, journal-recorded animals with habitat culling.
+Varied 32645 spruce scales including 2806 larger mature trees; added 699 broadleaf trees with three LODs around camps/lakes/trails.
+2026-10-03T16:37:05 · Lake clearings and grotto 40
+Pos1 new lake terrain height spread 3.21
+Dry Camp new lake terrain height spread 8.69
+Telaga Damar center=(-174.79, 34.44, -1.78) size=36 x 46 m; cleared vegetation=938; arrival=(-151.79, 37.22, -1.78)
+Telaga Damar shore trail connected, 49.6m ground-following spur.
+Telaga Senja center=(-522.50, 162.09, 566.29) size=36 x 46 m; cleared vegetation=757; arrival=(-499.50, 165.64, 566.29)
+Telaga Senja shore trail connected, 57.6m ground-following spur.
+Gua Embun: one continuous 136 x 144m terrain-fitted forest mound; open approach corridors and embedded arch rock.
+Gua Damar approach connected, 20.1m ground-following spur.
+Added Gua Damar, 12m deep rock grotto at (-131.79, 37.25, 5.22), with ground approach, collider, teleport surface and field note.
+Clustered shoreline rocks 372, with gaps for water access.
+Reseated 525901 vegetation roots to changed terrain and cave cover.
+2026-10-03T16:41:43 · Camp horses 41
+Added 12 animated camp horses after correcting ground-clearance sampling.
+2026-10-03T17:04:27 · Living surface finish 42
+Grotto inner and outer shells separated by 45cm; readable table label; moved Gua Embun discovery sign off entrance centreline.
+2026-10-03T17:09:26 · Cave ownership 43
+Entrance collider BoxCollider bounds=Center: (-310.00, 23.92, -105.00), Extents: (1.00, 0.06, 1.00) parent=GAMEPLAY
+2026-10-03T17:13:26 · Textured cave finish 44
+Gua Damar rock uses world-space stone detail; terrain lowered beneath the walkable floor to prevent grass protrusion.
+2026-10-03T18:36:27 · Readable camp signs 45
+Corrected 11 camp/survey signs with readable front and rear lettering.
+2026-10-03T18:40:16 · Readable camp signs 45
+Corrected 11 camp/survey signs with readable front and rear lettering.
+2026-10-03T18:43:36 · Thin XR menu pointers 46
+Teleport Interactor previous line width=0.01
+Teleport Interactor previous line width=0.01
+LineVisual previous line renderer width=1
+Teleport Interactor previous line renderer width=0.01
+LineVisual previous line renderer width=1
+Teleport Interactor previous line renderer width=0.01
+2026-10-03T18:43:55 · Restore testing mode
+2026-10-03T18:46:26 · Restore testing mode
+2026-10-04T02:22:07 · Character expedition 47
+Untitled mesh colliders 0; nearby tree trunk pool; 12 Indonesian-speaking walking NPCs; Creative Characters player.
+2026-10-04T11:58:30 · Restore testing mode
+2026-10-04T13:07:32 · Restore testing mode

@@ -1,0 +1,4 @@
+Instanced vegetation: 154539; regional trunk colliders: 37930
+Playable footprint: 2304 x 2304 metres; summit 530 m above local origin (fictional elevation 1680 m).
+Purposeful named routes: 25
+Preserved source lakes: 4, connected cascade chain.

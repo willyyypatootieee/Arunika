@@ -1,0 +1,20 @@
+# Gunungsari low-poly terrain palette
+newmtl Foothill
+Kd 0.20 0.38 0.10
+Ka 0.20 0.38 0.10
+
+newmtl Forest
+Kd 0.13 0.30 0.08
+Ka 0.13 0.30 0.08
+
+newmtl Highland
+Kd 0.34 0.37 0.18
+Ka 0.34 0.37 0.18
+
+newmtl Rock
+Kd 0.31 0.29 0.25
+Ka 0.31 0.29 0.25
+
+newmtl Summit
+Kd 0.70 0.68 0.59
+Ka 0.70 0.68 0.59

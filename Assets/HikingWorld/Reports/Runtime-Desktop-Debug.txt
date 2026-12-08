@@ -1,0 +1,80 @@
+Runtime smoke test · Desktop Debug · 2026-09-30T16:44:59
+Testing actual runtime destinations, gravity, audio listeners, shared activation and profile switching.
+PASS Rusa deer 3 pet/trust/follow state
+PASS Forest chicken 5 pet/trust/follow state
+PASS Rusa deer 2 pet/trust/follow state
+PASS Rusa deer 7 pet/trust/follow state
+PASS Rusa deer 3 pet/trust/follow state
+PASS Rusa deer 8 pet/trust/follow state
+PASS Forest chicken 5 pet/trust/follow state
+PASS Rusa deer 3 pet/trust/follow state
+PASS Rusa deer 1 pet/trust/follow state
+PASS Rusa deer 4 pet/trust/follow state
+PASS Rusa deer 2 pet/trust/follow state
+PASS Rusa deer 8 pet/trust/follow state
+PASS Forest chicken 5 pet/trust/follow state
+PASS Rusa deer 4 pet/trust/follow state
+PASS Rusa deer 9 pet/trust/follow state
+PASS Rusa deer 4 pet/trust/follow state
+PASS Rusa deer 2 pet/trust/follow state
+PASS Rusa deer 1 pet/trust/follow state
+PASS Rusa deer 9 pet/trust/follow state
+PASS Forest chicken 6 pet/trust/follow state
+PASS Forest chicken 10 pet/trust/follow state
+PASS Forest chicken 6 pet/trust/follow state
+PASS Rusa deer 8 pet/trust/follow state
+PASS Rusa deer 7 pet/trust/follow state
+PASS Forest chicken 6 pet/trust/follow state
+PASS Forest chicken 10 pet/trust/follow state
+PASS Pos3 trail stamp shared action/discovery
+PASS Lake observation board shared action/discovery
+PASS Pos2 trail stamp shared action/discovery
+PASS Pos1 trail stamp shared action/discovery
+PASS Summit trail stamp shared action/discovery
+PASS Grassland trail stamp shared action/discovery
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Backpack shared Activate on/off; grab component=True
+PASS Trail journal shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Lantern shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Water bottle shared Activate on/off; grab component=True
+PASS Compass shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+PASS Flashlight shared Activate on/off; grab component=True
+PASS Loose lake pebble shared Activate on/off; grab component=True
+Quality VRMedium: VR MEDIUM
+Quality VRHigh: VR HIGH
+Quality EditorFast: EDITOR FAST
+Quality VRLow: VR LOW
+PASS quality cycle restored original profile
+PASS Basecamp: position=(-53.00, 11.92, -100.00), ground=True, slope=0.0, active listeners=1
+PASS Pos1: position=(-125.00, 39.92, 40.00), ground=True, slope=0.0, active listeners=1
+PASS Pos2: position=(-245.00, 113.92, 245.00), ground=True, slope=0.0, active listeners=1
+PASS FireRegion: position=(-365.00, 173.92, 455.00), ground=True, slope=0.0, active listeners=1
+PASS Pos3: position=(-170.00, 243.92, 670.00), ground=True, slope=0.0, active listeners=1
+PASS Grassland: position=(45.00, 341.92, 840.00), ground=True, slope=0.0, active listeners=1
+PASS Ridge: position=(65.00, 439.92, 1040.00), ground=True, slope=0.0, active listeners=1
+PASS Summit: position=(145.00, 531.92, 1240.00), ground=True, slope=0.0, active listeners=1
+PASS Lake: position=(137.00, 18.01, -100.00), ground=True, slope=0.7, active listeners=1
+PASS Waterfall: position=(50.00, 29.14, -40.00), ground=True, slope=34.8, active listeners=1
+PASS Lakeside Camp: position=(192.00, 19.86, -86.00), ground=True, slope=0.2, active listeners=1
+PASS Hidden Clearing: position=(-295.00, 24.92, -135.00), ground=True, slope=0.0, active listeners=1
+PASS West Lookout: position=(-520.00, 71.92, 55.00), ground=True, slope=0.0, active listeners=1
+PASS River Crossing: position=(35.00, 49.60, 2.00), ground=True, slope=18.0, active listeners=1
+PASS Tarn: position=(140.00, 100.82, 120.00), ground=True, slope=51.1, active listeners=1
+PASS Forest Shelter: position=(-450.00, 109.86, 280.00), ground=True, slope=0.1, active listeners=1
+PASS Dry Camp: position=(-490.00, 174.86, 510.00), ground=True, slope=0.0, active listeners=1
+PASS East Camp: position=(305.00, 184.92, 560.00), ground=True, slope=0.0, active listeners=1
+PASS Savanna Camp: position=(325.00, 320.92, 855.00), ground=True, slope=0.0, active listeners=1
+PASS Sunrise Spur: position=(450.00, 355.81, 1040.00), ground=True, slope=6.7, active listeners=1
+PASS Gua Embun: position=(-310.00, 25.71, -105.00), ground=True, slope=4.1, active listeners=1
+PASS Telaga Rimba: position=(-260.87, 25.06, -176.53), ground=True, slope=4.4, active listeners=1
+PASS Telaga Pakis: position=(-464.24, 109.95, 258.50), ground=True, slope=10.6, active listeners=1
+PASS ambience sources audible=1
+Editor sampling (not headset benchmark): median 11.5 ms, p95 21.3 ms; 2654 editor update samples.
+Completed

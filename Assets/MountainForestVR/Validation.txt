@@ -1,0 +1,28 @@
+Scene: Assets/Scenes/Pengunungan_Forest_VR.unity
+Environment only: True
+Trees: 6089
+Lakes: 4
+Missing scripts: 0
+Invalid materials: 0
+Unsupported natural slope samples: 0
+Maximum sampled natural slope: 37.12 degrees
+Basecamp inner 52 x 32 m height range: 0.196 m
+Original summit inner 14 x 10 m height range: 0.000 m
+Stream terrain intersections: 0
+Errors: 
+Branch routes: 10
+Unsupported path samples: 0
+Blocked path capsule samples: 0
+Outer spruce trees: 24000
+Lakeside camp inner 64 x 40 m height range: 0.000 m
+High camp inner 54 x 34 m height range: 0.000 m
+Obstructions: 
+Water intersections: 
+Ground bounds: (2026.19, 206.03, 1799.17)
+Highest terrain vertex: 209.00 m
+High summit elevation: 209 m
+Undergrowth clumps: 6926
+Fallen logs: 74
+Trail deadfalls: 6
+Rock instances: 1132
+Spray emitters: 8

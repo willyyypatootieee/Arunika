@@ -1,0 +1,16 @@
+PASS Shared jump apex 0.79 m (Desktop Debug)
+PASS Crouch changes collision capsule and eye height
+PASS Standing blocked by overhead geometry
+PASS Stand after leaving obstruction
+PASS Keyboard Space input produces 0.79 m jump; key=True command=True grounded=True crouched=False blocked=False current=6 simulated=6
+PASS Desktop can acquire grounded pushable
+PASS Push displaced rigidbody 0.73 m
+PASS Pull returns toward original position
+PASS Touch movement command works without enabled keyboard
+PASS Backpack opens interactive inventory
+PASS Inventory stores actual equipment
+PASS Inventory rejects storing itself
+PASS Inventory retrieves the same equipment
+PASS Inventory closes and releases movement
+PASS Ordered cave expedition records all three checkpoints
+PASS One active AudioListener

@@ -1,0 +1,4 @@
+2026-10-04T12:57:26 Editor simulation
+PASS Instanced tree collision indexed: 84136
+PASS Nearby instanced trunk blocks a chest-height ray
+PASS CharacterController cannot walk through trunk

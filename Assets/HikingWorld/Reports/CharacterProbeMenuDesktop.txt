@@ -1,0 +1,11 @@
+2026-10-04T02:36:55 Editor simulation
+PASS Customize outfit wins UI raycast
+PASS Customize hair wins UI raycast
+PASS Customize face wins UI raycast
+PASS Rotate character wins UI raycast
+PASS Customization buttons change all three appearance choices
+PASS Exactly one variant per category visible
+PASS Appearance persists to a fresh character instance
+PASS Standalone menu canvas uses requested device mode
+PASS Character uses valid humanoid avatar and playing animation
+PASS Character menu fits safe area

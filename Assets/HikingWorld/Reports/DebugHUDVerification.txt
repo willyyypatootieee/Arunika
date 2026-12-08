@@ -1,0 +1,4 @@
+PASS Debug HUD exists
+PASS Measured FPS and p95 frame time
+PASS Movement and grounding snapshot
+PASS UGUI debug toggle opens/closes panel

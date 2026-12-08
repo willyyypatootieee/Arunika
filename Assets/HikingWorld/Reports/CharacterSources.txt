@@ -1,0 +1,231 @@
+ASSET Assets/ithappy/Creative_Characters_FREE/Prefabs/Base_Mesh.prefab
+  Base_Mesh active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Accessories active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Accessories bones=44 root=Root enabled=True bounds=Center: (0.00, 1.64, -0.02), Extents: (0.14, 0.18, 0.13)
+  Body active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Body bones=44 root=Root enabled=True bounds=Center: (0.00, 0.87, -0.01), Extents: (0.73, 0.98, 0.25)
+  Faces active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Faces bones=44 root=Root enabled=True bounds=Center: (0.00, 1.66, 0.01), Extents: (0.15, 0.17, 0.15)
+  Full_body active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Full_body bones=44 root=Root enabled=True bounds=Center: (0.00, 0.88, -0.01), Extents: (0.73, 0.95, 0.17)
+  Glasses active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Glasses bones=44 root=Root enabled=True bounds=Center: (0.00, 1.65, 0.00), Extents: (0.15, 0.19, 0.14)
+  Gloves active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Gloves bones=44 root=Root enabled=True bounds=Center: (0.01, 1.04, -0.01), Extents: (0.73, 0.10, 0.10)
+  Hairstyle active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Hairstyle bones=44 root=Root enabled=True bounds=Center: (0.00, 1.63, 0.01), Extents: (0.15, 0.19, 0.15)
+  Hat active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Hat bones=44 root=Root enabled=True bounds=Center: (0.00, 1.71, -0.01), Extents: (0.22, 0.25, 0.17)
+  Mustache active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Mustache bones=44 root=Root enabled=True bounds=Center: (0.00, 1.63, 0.01), Extents: (0.16, 0.22, 0.15)
+  Outerwear active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Outerwear bones=44 root=Root enabled=True bounds=Center: (0.00, 1.15, -0.01), Extents: (0.74, 0.29, 0.16)
+  Pants active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Pants bones=44 root=Root enabled=True bounds=Center: (0.01, 0.42, -0.02), Extents: (0.22, 0.46, 0.15)
+  Shoes active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Shoes bones=44 root=Root enabled=True bounds=Center: (0.01, 0.13, 0.04), Extents: (0.19, 0.13, 0.17)
+  T_Shirt active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN T_Shirt bones=44 root=Root enabled=True bounds=Center: (0.00, 1.08, -0.02), Extents: (0.24, 0.37, 0.16)
+ASSET Assets/ithappy/Creative_Characters_FREE/Prefabs/Outwear/Outwear_004.prefab
+  Outwear_004 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Outwear_004 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+    SKIN Outwear_004 bones=44 root=Root enabled=True bounds=Center: (0.00, 1.09, -0.03), Extents: (0.35, 0.39, 0.24)
+  Skeleton active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+ASSET Assets/FBX/Untitled.glb
+  Cube active=True scale=(1.14, 0.32, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube.001 active=True scale=(1.14, 1.05, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube.002 active=True scale=(0.21, 0.19, 0.17) rot=(0.00, 0.00, 0.00)
+  Cube.003 active=True scale=(0.11, 0.11, 0.11) rot=(0.00, 0.00, 0.00)
+  Cube.004 active=True scale=(0.21, 0.19, 0.17) rot=(0.00, 0.00, 0.00)
+  Cube.005 active=True scale=(0.11, 0.11, 0.11) rot=(0.00, 0.00, 0.00)
+  Cube.006 active=True scale=(0.21, 0.19, 0.17) rot=(0.00, 0.00, 0.00)
+  Cube.007 active=True scale=(0.11, 0.11, 0.11) rot=(0.00, 0.00, 0.00)
+  Cube.008 active=True scale=(1.14, 0.18, 5.25) rot=(0.00, 0.00, 0.00)
+  Cube.009 active=True scale=(1.00, 1.00, 5.02) rot=(0.00, 0.00, 0.00)
+  Cube.010 active=True scale=(1.14, 1.00, 5.51) rot=(0.00, 0.00, 0.00)
+  Cube.011 active=True scale=(-1.62, -0.76, -0.05) rot=(0.00, 180.00, 180.00)
+  Cube.012 active=True scale=(1.00, 1.00, 2.90) rot=(0.00, 0.00, 0.00)
+  Cube.013 active=True scale=(1.00, 1.00, 2.90) rot=(0.00, 0.00, 0.00)
+  Cube.014 active=True scale=(0.21, 0.19, 0.17) rot=(0.00, 0.00, 0.00)
+  Cube.015 active=True scale=(0.11, 0.11, 0.11) rot=(0.00, 0.00, 0.00)
+  Cube.016 active=True scale=(0.21, 0.19, 0.17) rot=(0.00, 0.00, 0.00)
+  Cube.017 active=True scale=(0.11, 0.11, 0.11) rot=(0.00, 0.00, 0.00)
+  Cube.018 active=True scale=(0.21, 0.19, 0.17) rot=(0.00, 0.00, 0.00)
+  Cube.019 active=True scale=(0.11, 0.08, 0.11) rot=(0.00, 0.00, 0.00)
+  Cube.020 active=True scale=(0.21, 0.19, 0.17) rot=(0.00, 0.00, 0.00)
+  Cube.021 active=True scale=(0.11, 0.08, 0.11) rot=(0.00, 0.00, 0.00)
+  Cube.022 active=True scale=(-0.04, -0.07, -2.72) rot=(0.00, 0.00, 180.00)
+  Cube.023 active=True scale=(-0.04, -0.07, -2.72) rot=(0.00, 0.00, 180.00)
+  Cube.024 active=True scale=(-0.04, -0.39, -0.07) rot=(0.00, 0.00, 180.00)
+  Cube.025 active=True scale=(-0.04, -0.39, -0.07) rot=(0.00, 270.00, 180.00)
+  Cube.026 active=True scale=(-0.04, -0.39, -0.07) rot=(0.00, 0.00, 180.00)
+  Cube.027 active=True scale=(-0.04, -0.07, -1.44) rot=(0.00, 270.00, 180.00)
+  Cube.028 active=True scale=(-0.04, -0.07, -1.44) rot=(0.00, 270.00, 180.00)
+  Cube.029 active=True scale=(-0.04, -0.39, -0.07) rot=(0.00, 270.00, 180.00)
+  Cube.030 active=True scale=(-0.04, -0.39, -0.07) rot=(0.00, 0.00, 180.00)
+  door active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Empty active=True scale=(4.12, 4.12, 4.12) rot=(89.98, 0.00, 0.00)
+  F active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model active=True scale=(0.97, 0.97, 0.97) rot=(270.00, 270.00, 0.00)
+  Object_4 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.001 active=True scale=(0.97, 0.97, 0.97) rot=(270.00, 270.00, 0.00)
+  Object_4.001 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.002 active=True scale=(0.97, 0.97, 0.97) rot=(270.00, 180.00, 0.00)
+  Object_4.002 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.003 active=True scale=(0.97, 0.97, 0.97) rot=(270.00, 180.00, 0.00)
+  Object_4.003 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.004 active=True scale=(1.00, 1.00, 1.00) rot=(270.02, 0.00, 0.00)
+  Object_28 active=True scale=(0.21, 0.21, 0.21) rot=(0.00, 90.00, 0.00)
+  Object_28.001 active=True scale=(0.21, 0.21, 0.21) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.005 active=True scale=(1.00, 1.00, 1.00) rot=(270.02, 0.00, 0.00)
+  01_all_0 active=True scale=(0.20, 0.20, 0.20) rot=(0.00, 180.04, 0.00)
+  01_1_all_0 active=True scale=(0.19, 0.19, 0.19) rot=(0.00, 192.70, 0.00)
+  02_3_all_0 active=True scale=(0.22, 0.22, 0.22) rot=(0.00, 148.59, 0.00)
+  Sketchfab_model.006 active=True scale=(0.05, 0.05, 0.05) rot=(270.02, 0.00, 0.00)
+  handel_2_door_0 active=True scale=(0.16, 0.16, 0.20) rot=(0.00, 199.80, 0.00)
+  Sketchfab_model.007 active=True scale=(1.00, 1.00, 1.00) rot=(270.02, 0.00, 0.00)
+  Sketchfab_model.008 active=True scale=(0.00, 0.00, 0.00) rot=(270.02, 0.00, 0.00)
+  chair_chair_0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  chair.001_chair_0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  chair.002_chair_0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  chair.003_chair_0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  table01.001_tableWooden_0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.009 active=True scale=(0.01, 0.01, 0.01) rot=(270.00, 359.12, 0.00)
+  Sketchfab_model.010 active=True scale=(0.45, 0.45, 0.45) rot=(270.02, 0.00, 0.00)
+  Cube__0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry__0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.011 active=True scale=(0.45, 0.45, 0.45) rot=(270.02, 0.00, 0.00)
+  Cube__0.001 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube__0.008 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 343.51)
+  Cube__0.009 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 343.51)
+  Symmetry__0.001 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.001 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.008 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 343.51)
+  Symmetry_1__0.009 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 343.51)
+  Sketchfab_model.012 active=True scale=(0.45, 0.45, 0.45) rot=(270.02, 0.00, 0.00)
+  Cube__0.002 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube__0.003 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube__0.004 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube__0.005 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube__0.006 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Cube__0.007 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry__0.002 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.002 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.003 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.004 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.005 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.006 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Symmetry_1__0.007 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.013 active=True scale=(0.77, 0.77, 0.77) rot=(270.02, 0.00, 0.00)
+  Object_2 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.014 active=True scale=(0.77, 0.77, 0.77) rot=(270.00, 270.00, 0.00)
+  Object_2.001 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.015 active=True scale=(0.77, 0.77, 0.77) rot=(270.00, 270.00, 0.00)
+  Object_2.002 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.016 active=True scale=(0.15, 0.15, 0.15) rot=(270.00, 190.54, 0.00)
+  Object_4.010 active=True scale=(1.00, 1.00, 1.00) rot=(0.00, 0.00, 0.00)
+  Sketchfab_model.017 active=True scale=(-26.33, -26.33, -26.33) rot=(90.00, 262.00, 0.00)
+  mesh_0 active=True scale=(1.48, 1.48, 1.48) rot=(14.40, 352.10, 0.03)
+    SKIN mesh_0 bones=0 root= enabled=True bounds=Center: (0.00, 0.00, 0.00), Extents: (1.25, 0.00, 0.50)
+  Text.001 active=True scale=(0.38, 0.38, 0.38) rot=(90.00, 0.00, 0.00)
+  Text.002 active=True scale=(0.39, 0.39, 0.39) rot=(90.00, 0.00, 0.00)
+  Text.003 active=True scale=(0.39, 0.39, 0.39) rot=(90.00, 0.00, 0.00)
+ASSET Assets/FBX/Senter.glb
+  Senter active=True scale=(1.00, 0.31, 1.00) rot=(67.50, 90.00, 90.00)
+FBX SCENE Symmetry_1__0.009 asset=Assets/FBX/Untitled.glb position=(-44.40, 12.00, -78.49) scale=(0.00, 0.00, 0.00) bounds=Center: (-44.40, 12.00, -78.49), Extents: (0.20, 0.10, 0.28) colliders=0
+FBX SCENE Object_28.001 asset=Assets/FBX/Untitled.glb position=(-47.49, 10.78, -85.67) scale=(0.02, 0.21, 0.02) bounds=Center: (-47.24, 11.04, -85.71), Extents: (0.30, 0.47, 0.31) colliders=0
+FBX SCENE Cube.017 asset=Assets/FBX/Untitled.glb position=(-42.66, 10.22, -79.10) scale=(0.11, 0.11, 0.11) bounds=Center: (-42.66, 11.22, -79.10), Extents: (0.15, 1.10, 0.15) colliders=0
+FBX SCENE Cube__0.004 asset=Assets/FBX/Untitled.glb position=(-43.46, 12.67, -86.74) scale=(0.00, 0.00, 0.00) bounds=Center: (-43.46, 12.67, -86.74), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE Cube.001 asset=Assets/FBX/Untitled.glb position=(-45.59, 11.60, -86.04) scale=(1.14, 1.05, 1.00) bounds=Center: (-43.13, 11.68, -84.77), Extents: (5.43, 1.13, 5.53) colliders=0
+FBX SCENE Cube.019 asset=Assets/FBX/Untitled.glb position=(-48.39, 10.16, -79.92) scale=(0.11, 0.08, 0.11) bounds=Center: (-48.39, 10.94, -79.92), Extents: (0.15, 0.86, 0.15) colliders=0
+FBX SCENE handel_2_door_0 asset=Assets/FBX/Untitled.glb position=(-48.71, 11.34, -84.40) scale=(0.01, 0.01, 0.01) bounds=Center: (-48.13, 11.43, -84.55), Extents: (0.70, 0.91, 0.74) colliders=0
+FBX SCENE Cube.018 asset=Assets/FBX/Untitled.glb position=(-48.19, 10.45, -80.21) scale=(0.21, 0.19, 0.17) bounds=Center: (-48.38, 10.04, -79.92), Extents: (0.24, 0.09, 0.24) colliders=0
+FBX SCENE Cube.004 asset=Assets/FBX/Untitled.glb position=(-45.11, 11.06, -91.11) scale=(0.21, 0.19, 0.17) bounds=Center: (-45.30, 10.64, -90.82), Extents: (0.24, 0.09, 0.24) colliders=0
+FBX SCENE Text.001 asset=Assets/FBX/Untitled.glb position=(-49.15, 13.48, -87.17) scale=(0.38, 0.38, 0.38) bounds=Center: (-48.15, 13.57, -88.64), Extents: (1.00, 0.18, 1.46) colliders=0
+FBX SCENE Cube.015 asset=Assets/FBX/Untitled.glb position=(-46.95, 10.22, -82.04) scale=(0.11, 0.11, 0.11) bounds=Center: (-46.95, 11.22, -82.04), Extents: (0.15, 1.10, 0.15) colliders=0
+FBX SCENE Symmetry__0.001 asset=Assets/FBX/Untitled.glb position=(-48.10, 12.67, -85.61) scale=(0.00, 0.00, 0.00) bounds=Center: (-48.10, 12.66, -85.61), Extents: (0.21, 0.01, 0.29) colliders=0
+FBX SCENE Cube.008 asset=Assets/FBX/Untitled.glb position=(-44.29, 12.88, -85.81) scale=(1.14, 0.18, 5.25) bounds=Center: (-44.42, 12.82, -85.62), Extents: (6.69, 0.17, 6.41) colliders=0
+FBX SCENE Symmetry_1__0.007 asset=Assets/FBX/Untitled.glb position=(-44.63, 12.67, -82.06) scale=(0.00, 0.00, 0.00) bounds=Center: (-44.63, 12.66, -82.06), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE chair.002_chair_0 asset=Assets/FBX/Untitled.glb position=(-41.83, 10.58, -83.26) scale=(0.36, 0.36, 0.36) bounds=Center: (-41.83, 10.95, -83.26), Extents: (0.30, 0.37, 0.29) colliders=0
+FBX SCENE Object_4.002 asset=Assets/FBX/Untitled.glb position=(-39.62, 10.56, -86.24) scale=(0.97, 0.97, 0.97) bounds=Center: (-39.62, 11.62, -86.24), Extents: (0.58, 1.06, 0.49) colliders=0
+FBX SCENE Text.003 asset=Assets/FBX/Untitled.glb position=(-48.55, 13.11, -88.05) scale=(0.39, 0.39, 0.39) bounds=Center: (-48.15, 13.20, -88.63), Extents: (0.41, 0.18, 0.58) colliders=0
+FBX SCENE Cube.022 asset=Assets/FBX/Untitled.glb position=(-46.31, 10.59, -78.33) scale=(-0.04, -0.07, -2.72) bounds=Center: (-46.31, 10.59, -78.33), Extents: (2.27, 0.07, 1.57) colliders=0
+FBX SCENE 01_1_all_0 asset=Assets/FBX/Untitled.glb position=(-46.35, 11.23, -86.10) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.35, 11.25, -86.10), Extents: (0.11, 0.02, 0.09) colliders=0
+FBX SCENE Cube.026 asset=Assets/FBX/Untitled.glb position=(-47.61, 10.69, -79.12) scale=(-0.04, -0.39, -0.07) bounds=Center: (-47.61, 10.69, -79.12), Extents: (0.08, 0.39, 0.07) colliders=0
+FBX SCENE Cube__0.007 asset=Assets/FBX/Untitled.glb position=(-44.63, 12.67, -82.06) scale=(0.00, 0.00, 0.00) bounds=Center: (-44.63, 12.67, -82.06), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE Object_28 asset=Assets/FBX/Untitled.glb position=(-45.89, 10.78, -84.93) scale=(0.02, 0.21, 0.02) bounds=Center: (-45.93, 11.04, -85.17), Extents: (0.31, 0.47, 0.30) colliders=0
+FBX SCENE Cube__0.005 asset=Assets/FBX/Untitled.glb position=(-42.08, 12.67, -85.80) scale=(0.00, 0.00, 0.00) bounds=Center: (-42.08, 12.67, -85.80), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE 02_3_all_0 asset=Assets/FBX/Untitled.glb position=(-47.01, 11.27, -85.12) scale=(0.00, 0.00, 0.00) bounds=Center: (-47.01, 11.27, -85.12), Extents: (0.11, 0.01, 0.13) colliders=0
+FBX SCENE Cube.030 asset=Assets/FBX/Untitled.glb position=(-45.15, 10.69, -77.45) scale=(-0.04, -0.39, -0.07) bounds=Center: (-45.15, 10.69, -77.45), Extents: (0.08, 0.39, 0.07) colliders=0
+FBX SCENE Object_2 asset=Assets/FBX/Untitled.glb position=(-43.52, 9.91, -78.43) scale=(0.77, 0.77, 0.77) bounds=Center: (-43.52, 10.35, -78.43), Extents: (0.71, 0.45, 0.83) colliders=0
+FBX SCENE chair_chair_0 asset=Assets/FBX/Untitled.glb position=(-43.06, 10.58, -83.43) scale=(0.36, 0.36, 0.36) bounds=Center: (-43.06, 10.95, -83.43), Extents: (0.29, 0.37, 0.30) colliders=0
+FBX SCENE Text.002 asset=Assets/FBX/Untitled.glb position=(-48.53, 13.90, -88.08) scale=(0.39, 0.39, 0.39) bounds=Center: (-48.09, 13.98, -88.73), Extents: (0.45, 0.18, 0.64) colliders=0
+FBX SCENE Symmetry_1__0.004 asset=Assets/FBX/Untitled.glb position=(-43.46, 12.67, -86.74) scale=(0.00, 0.00, 0.00) bounds=Center: (-43.46, 12.66, -86.74), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE Cube.009 asset=Assets/FBX/Untitled.glb position=(-44.05, 13.94, -85.71) scale=(1.00, 1.00, 5.02) bounds=Center: (-44.04, 13.87, -85.69), Extents: (6.36, 0.99, 6.05) colliders=0
+FBX SCENE Object_4.003 asset=Assets/FBX/Untitled.glb position=(-40.70, 10.56, -86.97) scale=(0.97, 0.97, 0.97) bounds=Center: (-40.70, 11.62, -86.97), Extents: (0.58, 1.06, 0.49) colliders=0
+FBX SCENE Symmetry_1__0.008 asset=Assets/FBX/Untitled.glb position=(-46.63, 12.00, -80.01) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.63, 12.00, -80.02), Extents: (0.20, 0.10, 0.28) colliders=0
+FBX SCENE Cube.006 asset=Assets/FBX/Untitled.glb position=(-49.18, 11.06, -85.14) scale=(0.21, 0.19, 0.17) bounds=Center: (-49.37, 10.64, -84.86), Extents: (0.24, 0.09, 0.24) colliders=0
+FBX SCENE Object_2.002 asset=Assets/FBX/Untitled.glb position=(-46.81, 9.91, -79.15) scale=(0.77, 0.77, 0.77) bounds=Center: (-46.81, 10.35, -79.15), Extents: (0.83, 0.45, 0.71) colliders=0
+FBX SCENE Cube.014 asset=Assets/FBX/Untitled.glb position=(-46.74, 10.45, -82.33) scale=(0.21, 0.19, 0.17) bounds=Center: (-46.94, 10.04, -82.04), Extents: (0.24, 0.09, 0.24) colliders=0
+FBX SCENE Symmetry_1__0.005 asset=Assets/FBX/Untitled.glb position=(-42.08, 12.67, -85.80) scale=(0.00, 0.00, 0.00) bounds=Center: (-42.08, 12.66, -85.80), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE Cube.016 asset=Assets/FBX/Untitled.glb position=(-42.45, 10.45, -79.39) scale=(0.21, 0.19, 0.17) bounds=Center: (-42.65, 10.04, -79.10), Extents: (0.24, 0.09, 0.24) colliders=0
+FBX SCENE Cube.010 asset=Assets/FBX/Untitled.glb position=(-46.02, 12.55, -83.04) scale=(1.14, 1.00, 5.51) bounds=Center: (-44.12, 13.81, -85.82), Extents: (7.28, 1.35, 7.10) colliders=0
+FBX SCENE chair.003_chair_0 asset=Assets/FBX/Untitled.glb position=(-43.01, 10.58, -84.16) scale=(0.36, 0.36, 0.36) bounds=Center: (-43.02, 10.95, -84.16), Extents: (0.22, 0.37, 0.23) colliders=0
+FBX SCENE Senter asset=Assets/FBX/Senter.glb position=(-43.65, 11.47, -96.22) scale=(0.06, 0.06, 0.06) bounds=Center: (-43.65, 10.98, -96.22), Extents: (0.07, 0.55, 0.07) colliders=0
+FBX SCENE Cube.020 asset=Assets/FBX/Untitled.glb position=(-43.90, 10.45, -77.27) scale=(0.21, 0.19, 0.17) bounds=Center: (-44.09, 10.04, -76.99), Extents: (0.24, 0.09, 0.24) colliders=0
+FBX SCENE Symmetry__0.002 asset=Assets/FBX/Untitled.glb position=(-44.71, 12.67, -84.91) scale=(0.00, 0.00, 0.00) bounds=Center: (-44.71, 12.66, -84.91), Extents: (0.21, 0.01, 0.29) colliders=0
+FBX SCENE Cube.005 asset=Assets/FBX/Untitled.glb position=(-45.31, 10.83, -90.82) scale=(0.11, 0.11, 0.11) bounds=Center: (-45.31, 11.83, -90.82), Extents: (0.15, 1.10, 0.15) colliders=0
+FBX SCENE Symmetry__0 asset=Assets/FBX/Untitled.glb position=(-46.11, 12.67, -88.51) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.11, 12.66, -88.51), Extents: (0.21, 0.01, 0.29) colliders=0
+FBX SCENE Object_4 asset=Assets/FBX/Untitled.glb position=(-40.49, 10.56, -82.39) scale=(0.97, 0.97, 0.97) bounds=Center: (-40.49, 11.62, -82.39), Extents: (0.49, 1.06, 0.58) colliders=0
+FBX SCENE Symmetry_1__0 asset=Assets/FBX/Untitled.glb position=(-46.11, 12.67, -88.51) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.11, 12.66, -88.51), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE Symmetry_1__0.001 asset=Assets/FBX/Untitled.glb position=(-48.10, 12.67, -85.61) scale=(0.00, 0.00, 0.00) bounds=Center: (-48.10, 12.66, -85.61), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE Object_2.001 asset=Assets/FBX/Untitled.glb position=(-44.91, 9.91, -77.85) scale=(0.77, 0.77, 0.77) bounds=Center: (-44.91, 10.35, -77.85), Extents: (0.83, 0.45, 0.71) colliders=0
+FBX SCENE Cube.007 asset=Assets/FBX/Untitled.glb position=(-49.38, 10.83, -84.85) scale=(0.11, 0.11, 0.11) bounds=Center: (-49.38, 11.83, -84.85), Extents: (0.15, 1.10, 0.15) colliders=0
+FBX SCENE Cube__0.002 asset=Assets/FBX/Untitled.glb position=(-44.71, 12.67, -84.91) scale=(0.00, 0.00, 0.00) bounds=Center: (-44.71, 12.67, -84.91), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE Cube.003 asset=Assets/FBX/Untitled.glb position=(-46.39, 10.83, -89.24) scale=(0.11, 0.11, 0.11) bounds=Center: (-46.39, 11.83, -89.24), Extents: (0.15, 1.10, 0.15) colliders=0
+FBX SCENE Cube__0.008 asset=Assets/FBX/Untitled.glb position=(-46.63, 12.00, -80.01) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.63, 12.00, -80.01), Extents: (0.23, 0.11, 0.30) colliders=0
+FBX SCENE Cube.011 asset=Assets/FBX/Untitled.glb position=(-45.40, 11.74, -88.19) scale=(-1.62, -0.76, -0.05) bounds=Center: (-45.40, 11.74, -88.19), Extents: (0.95, 0.76, 1.36) colliders=0
+FBX SCENE Object_4.010 asset=Assets/FBX/Untitled.glb position=(-46.84, 11.25, -85.50) scale=(0.15, 0.15, 0.15) bounds=Center: (-46.90, 11.43, -85.52), Extents: (0.20, 0.20, 0.31) colliders=0
+FBX SCENE chair.001_chair_0 asset=Assets/FBX/Untitled.glb position=(-42.21, 10.58, -82.70) scale=(0.36, 0.36, 0.36) bounds=Center: (-42.21, 10.95, -82.70), Extents: (0.30, 0.37, 0.30) colliders=0
+FBX SCENE Cube.012 asset=Assets/FBX/Untitled.glb position=(-45.55, 10.65, -79.39) scale=(1.00, 1.00, 2.90) bounds=Center: (-45.55, 12.21, -79.39), Extents: (3.26, 0.47, 2.91) colliders=0
+FBX SCENE table01.001_tableWooden_0 asset=Assets/FBX/Untitled.glb position=(-42.44, 10.58, -83.39) scale=(0.36, 0.36, 0.36) bounds=Center: (-42.44, 10.89, -83.39), Extents: (0.86, 0.30, 0.95) colliders=0
+FBX SCENE Cube__0.001 asset=Assets/FBX/Untitled.glb position=(-48.10, 12.67, -85.61) scale=(0.00, 0.00, 0.00) bounds=Center: (-48.10, 12.67, -85.61), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE Cube.025 asset=Assets/FBX/Untitled.glb position=(-43.42, 10.69, -77.53) scale=(-0.04, -0.39, -0.07) bounds=Center: (-43.42, 10.69, -77.53), Extents: (0.07, 0.39, 0.08) colliders=0
+FBX SCENE Cube.028 asset=Assets/FBX/Untitled.glb position=(-43.24, 10.85, -77.94) scale=(-0.04, -0.07, -1.44) bounds=Center: (-43.24, 10.85, -77.94), Extents: (0.84, 0.07, 1.21) colliders=0
+FBX SCENE Cube.002 asset=Assets/FBX/Untitled.glb position=(-46.18, 11.06, -89.53) scale=(0.21, 0.19, 0.17) bounds=Center: (-46.38, 10.64, -89.25), Extents: (0.24, 0.09, 0.24) colliders=0
+FBX SCENE Cube.021 asset=Assets/FBX/Untitled.glb position=(-44.10, 10.16, -76.98) scale=(0.11, 0.08, 0.11) bounds=Center: (-44.10, 10.94, -76.98), Extents: (0.15, 0.86, 0.15) colliders=0
+FBX SCENE Cube.013 asset=Assets/FBX/Untitled.glb position=(-45.55, 10.51, -79.39) scale=(1.00, 1.00, 2.90) bounds=Center: (-45.46, 12.10, -79.53), Extents: (3.30, 0.47, 2.95) colliders=0
+FBX SCENE Object_4.001 asset=Assets/FBX/Untitled.glb position=(-39.71, 10.56, -83.53) scale=(0.97, 0.97, 0.97) bounds=Center: (-39.71, 11.62, -83.53), Extents: (0.49, 1.06, 0.58) colliders=0
+FBX SCENE 01_all_0 asset=Assets/FBX/Untitled.glb position=(-46.46, 11.23, -85.93) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.46, 11.26, -85.92), Extents: (0.14, 0.02, 0.13) colliders=0
+FBX SCENE Cube.024 asset=Assets/FBX/Untitled.glb position=(-46.35, 10.69, -78.26) scale=(-0.04, -0.39, -0.07) bounds=Center: (-46.35, 10.69, -78.26), Extents: (0.08, 0.39, 0.07) colliders=0
+FBX SCENE Symmetry_1__0.002 asset=Assets/FBX/Untitled.glb position=(-44.71, 12.67, -84.91) scale=(0.00, 0.00, 0.00) bounds=Center: (-44.71, 12.66, -84.91), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE Cube__0 asset=Assets/FBX/Untitled.glb position=(-46.11, 12.67, -88.51) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.11, 12.67, -88.51), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE Symmetry_1__0.003 asset=Assets/FBX/Untitled.glb position=(-43.33, 12.67, -83.97) scale=(0.00, 0.00, 0.00) bounds=Center: (-43.33, 12.66, -83.97), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE Cube.029 asset=Assets/FBX/Untitled.glb position=(-42.92, 10.69, -78.27) scale=(-0.04, -0.39, -0.07) bounds=Center: (-42.92, 10.69, -78.27), Extents: (0.07, 0.39, 0.08) colliders=0
+FBX SCENE Cube__0.003 asset=Assets/FBX/Untitled.glb position=(-43.33, 12.67, -83.97) scale=(0.00, 0.00, 0.00) bounds=Center: (-43.33, 12.67, -83.97), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE Cube.027 asset=Assets/FBX/Untitled.glb position=(-43.24, 10.59, -77.94) scale=(-0.04, -0.07, -1.44) bounds=Center: (-43.24, 10.59, -77.94), Extents: (0.84, 0.07, 1.21) colliders=0
+FBX SCENE Cube asset=Assets/FBX/Untitled.glb position=(-41.17, 10.27, -82.74) scale=(1.14, 0.32, 1.00) bounds=Center: (-44.27, 10.27, -85.54), Extents: (6.58, 0.32, 6.32) colliders=0
+FBX SCENE Cube__0.009 asset=Assets/FBX/Untitled.glb position=(-44.40, 12.00, -78.49) scale=(0.00, 0.00, 0.00) bounds=Center: (-44.40, 12.00, -78.49), Extents: (0.23, 0.11, 0.30) colliders=0
+FBX SCENE Symmetry_1__0.006 asset=Assets/FBX/Untitled.glb position=(-46.01, 12.67, -83.00) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.01, 12.66, -83.00), Extents: (0.21, 0.01, 0.28) colliders=0
+FBX SCENE Cube__0.006 asset=Assets/FBX/Untitled.glb position=(-46.01, 12.67, -83.00) scale=(0.00, 0.00, 0.00) bounds=Center: (-46.01, 12.67, -83.00), Extents: (0.23, 0.02, 0.31) colliders=0
+FBX SCENE Cube.023 asset=Assets/FBX/Untitled.glb position=(-46.31, 10.86, -78.33) scale=(-0.04, -0.07, -2.72) bounds=Center: (-46.31, 10.86, -78.33), Extents: (2.27, 0.07, 1.57) colliders=0
+CONTROLLER Assets/ithappy/Creative_Characters_FREE/Animations/Animation_Controllers/Character_Movement.controller
+  Vert Float default=0
+  Hor Float default=0
+  State Float default=0
+  IsJump Bool default=0
+  state Movement motion=Blend Tree
+  state Jump motion=Blend Tree
+CONTROLLER Assets/ithappy/Animals_FREE/Animations/Animation_Controllers/Horse.controller
+  State Float default=0
+  Vert Float default=0
+  state Blend Tree motion=Blend Tree
+CONTROLLER Assets/ithappy/Animals_FREE/Animations/Animation_Controllers/Kitty.controller
+  State Float default=0
+  Vert Float default=0
+  state Blend Tree motion=Blend Tree
+CONTROLLER Assets/ithappy/Animals_FREE/Animations/Animation_Controllers/Chicken.controller
+  State Float default=0
+  Vert Float default=0
+  state Blend Tree motion=Blend Tree
